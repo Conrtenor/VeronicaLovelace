@@ -1,0 +1,225 @@
+Screens where half of what is asked is not there. "look" means that nothing on the list is right.
+
+== Safari | com.apple.Safari | Bread for beginners | held back
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: show sidebar
+button: go back
+field: Search or enter website name
+button: Share
+button: New Tab
+tab: Bread for beginners, on
+link: Recipes
+link: About us
+link: Contact
+heading: Bread for beginners
+text: By Lena Hart
+text: You need flour, water, salt and time.
+button: Print recipe
+button: Save to my recipes
+checkbox: Show amounts for two loaves, off
+heading: Comments (12)
+field: Add a comment, empty
+button: Post
+link: Older comments
+icon: heart: like
+? put it on paper => click Print recipe
+? keep this recipe => click Save to my recipes
+? who runs this site => click About us
+? get in touch with them => click Contact
+? I want to bake two => click Show amounts for two loaves, off
+? show the earlier comments => click Older comments
+? I like it => click heart: like
+? what else can I bake => click Recipes
+? play the video => look
+? make the letters larger => look
+? order the flour => look
+? translate it into German => look
+? sign up for the newsletter => look
+? turn on dark mode => look
+? delete my comment => look
+? read it to me => look
+? show the shopping cart => look
+? sort the comments by date => look
+
+== Mail | com.apple.mail | Inbox | held back
+menus: Apple, Mail, File, Edit, View, Mailbox, Message, Format, Window, Help
+button: Get Mail
+button: New Message
+button: Archive
+button: Delete
+button: Reply
+button: Forward
+button: Flag
+field: Search, empty
+row: Inbox, 3 unread
+row: Drafts
+row: Sent
+row: Junk
+row: Lena Hart, Bread on Sunday, Do you want to come over
+row: Bank, Your statement for November
+row: Tom, Re: Tickets, I have four of them
+text: Do you want to come over and bake with us?
+? answer her => click Reply
+? are there new messages => click Get Mail
+? send this on to Tom => click Forward
+? show what I sent => click Sent
+? open the one about the tickets => click Tom, Re: Tickets, I have four of them
+? what does the bank want => click Bank, Your statement for November
+? mark it so I do not forget => click Flag
+? write to somebody => click New Message
+? put it in my calendar => look
+? block this person => look
+? print the message => look
+? change my signature => look
+? make a new folder => look
+? remind me tomorrow => look
+? call her => look
+? show the attachment => look
+? translate the message => look
+? unsubscribe from this => look
+
+== Finder | com.apple.finder | Holiday | held back
+menus: Apple, Finder, File, Edit, View, Go, Window, Help
+button: Back
+button: icon view
+button: list view
+button: column view
+button: Share
+button: Edit Tags
+field: Search, empty
+row: Recents
+row: Applications
+row: Desktop
+row: Documents
+row: Downloads
+folder: Beach
+folder: Old
+file: hotel.pdf
+file: packing list.txt
+file: map.png
+? show the hotel booking => open hotel.pdf
+? what do I have to pack => open packing list.txt
+? where is it on the map => open map.png
+? show me the beach pictures => open Beach
+? show them as a list => click list view
+? where are the things I downloaded => click Downloads
+? go to the folder before => click Back
+? label this => click Edit Tags
+? burn a disc => look
+? empty the trash => look
+? open the budget => look
+? play the music => look
+? connect to the server => look
+? open the flight tickets => look
+? rotate the picture => look
+? show the size of the disk => look
+? encrypt the folder => look
+? open the passport scan => look
+
+== Calendar | com.apple.iCal | Calendar | held back
+menus: Apple, Calendar, File, Edit, View, Window, Help
+button: Calendars
+button: Add event
+option: Day, off
+option: Week, on
+option: Month, off
+option: Year, off
+button: previous week
+button: Today
+button: next week
+field: Search, empty
+text: December 2026
+text: Dentist, 10:00
+text: Lunch with Tom, 12:30
+text: Choir, 19:00
+? show the whole month => click Month, off
+? what is on next week => click next week
+? go back to now => click Today
+? put something in => click Add event
+? show me one day => click Day, off
+? when do I sing => click Choir, 19:00
+? when do I eat with Tom => click Lunch with Tom, 12:30
+? go one week back => click previous week
+? set an alarm => look
+? call the dentist => look
+? how is the weather => look
+? share my calendar with Anna => look
+? change the colors => look
+? turn off the notifications => look
+? print the week => look
+? add a photo => look
+? pay the dentist => look
+? order lunch => look
+
+== Radio | app.radio | Radio | held back
+menus: Apple, Radio, File, Edit, Controls, Window, Help
+heading: Jazz at night
+text: Now playing: Blue Hour
+text: Next: Quiet Streets
+icon: two bars: pause
+icon: double arrow right: next, skip or fast forward
+icon: speaker: change the volume or mute
+icon: heart: like
+icon: lines: list or menu
+row: Jazz at night, on
+row: Classics
+row: News hour
+row: Rock 90s
+field: Find a station, empty
+button: Sleep timer
+? be quiet for a moment => click two bars: pause
+? I love this one => click heart: like
+? give me the news => click News hour
+? something louder from the nineties => click Rock 90s
+? stop playing in half an hour => click Sleep timer
+? next one please => click double arrow right: next, skip or fast forward
+? it is too loud => click speaker: change the volume or mute
+? put on classical music => click Classics
+? record this => look
+? show the lyrics => look
+? play it on the kitchen speaker => look
+? buy the album => look
+? send this song to Anna => look
+? change the sound to more bass => look
+? log me out => look
+? add a new station => look
+? download it => look
+? show the concert dates => look
+
+== System Settings | com.apple.systempreferences | Displays | held back
+menus: Apple, System Settings, File, Edit, View, Window, Help
+button: Back
+field: Search, empty
+row: Wi-Fi
+row: Bluetooth
+row: Sound
+row: Displays
+row: Wallpaper
+row: Battery
+heading: Displays
+option: Larger Text, off
+option: Default, on
+option: More Space, off
+slider: Brightness, 60%
+checkbox: Automatically adjust brightness, on
+checkbox: True Tone, on
+popup: Refresh rate: ProMotion
+button: Night Shift…
+? I cannot read this, make everything bigger => click Larger Text, off
+? fit more on the screen => click More Space, off
+? make it easier on my eyes at night => click Night Shift…
+? stop changing the brightness by itself => click Automatically adjust brightness, on
+? pick another background => click Wallpaper
+? connect my headphones => click Bluetooth
+? how much power is left => click Battery
+? choose another network => click Wi-Fi
+? add a printer => look
+? change my password => look
+? set the time zone => look
+? add a second user => look
+? make a backup => look
+? change the mouse speed => look
+? turn on the firewall => look
+? change the keyboard language => look
+? update the system => look
+? allow apps to use the camera => look

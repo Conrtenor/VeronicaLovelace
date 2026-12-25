@@ -1,0 +1,254 @@
+Requests for plain texts and headings that share no word with them, and requests for things that are
+not there. The first screens were used to choose the rules, the ones held back were not.
+
+    cargo run --release --example bench -- all bench/texts.txt
+
+== Finder | com.apple.finder | Belgeler
+menus: Apple, Finder, Dosya, Düzen, Görüntü, Git, Pencere, Yardım
+button: Geri
+button: İleri
+field: Ara, empty
+text: Uygulamalar
+text: Masaüstü
+text: Belgeler
+text: İndirilenler
+text: Filmler
+text: Müzik
+text: Resimler
+folder: Faturalar
+folder: Tatil
+? go to the downloads => click İndirilenler
+? show my pictures => click Resimler
+? go to the desktop => click Masaüstü
+? show me the applications => click Uygulamalar
+? go to my music => click Müzik
+? go to movies => click Filmler
+? order a pizza => look
+? make it brighter => look
+? skip this song => look
+
+== System Settings | com.apple.systempreferences | Genel
+menus: Apple, Sistem Ayarları, Düzen, Görüntü, Pencere, Yardım
+field: Ara, empty
+text: Wi-Fi
+text: Bluetooth
+text: Ağ
+text: Bildirimler
+text: Ses
+text: Ekran Süresi
+text: Genel
+text: Görünüm
+text: Klavye
+text: Pil
+heading: Genel
+? open the sound settings => click Ses
+? show the keyboard settings => click Klavye
+? open notifications => click Bildirimler
+? how is my battery => click Pil
+? change the appearance => click Görünüm
+? delete this file => look
+? play the next song => look
+? go back => look
+
+== Notes | com.apple.Notes | Shopping
+menus: Apple, Notes, File, Edit, Format, View, Window, Help
+button: New Note
+button: Delete
+field: Search, empty
+text: Shopping
+text: Milk, eggs, bread
+text: Trip to Rome
+text: Flights and hotel
+text: Doctor
+text: Ask about the back pain
+text: Workout plan
+text: Ideas for mum's birthday
+? open my groceries => click Shopping, click Milk, eggs, bread
+? show the note about my holiday in Italy => click Trip to Rome, click Flights and hotel
+? open the fitness note => click Workout plan
+? show the present ideas => click Ideas for mum's birthday
+? open the medical note => click Doctor, click Ask about the back pain
+? lock this note with a code => look
+? undo that => look
+? make it bold => look
+
+== Music | app.music | Playlist
+menus: Apple, Music, File, Edit, View, Window, Help
+button: Search
+text: Listen Now
+text: Browse
+text: Radio
+text: Library
+text: Recently Added
+text: Artists
+text: Songs
+heading: Rainy Sunday
+text: 12 songs, 48 minutes
+text: Low Tide
+text: Paper Boats
+? show my newest music => click Recently Added
+? go to all my singers => click Artists
+? show everything I own => click Library
+? go to my collection => click Library
+? skip this one => look
+? play it in random order => look
+? turn it down => look
+? what did I listen to yesterday => look
+
+== Safari | com.apple.Safari | City News | held back
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: Reload
+field: Search, empty
+heading: City News
+link: Sports
+link: Weather
+heading: Storm closes the harbour
+text: Ferries will not sail before Friday.
+link: Read more
+heading: New bakery on Elm Street
+text: Fresh bread from six in the morning.
+link: Read more
+heading: Most read
+link: Bus drivers want more pay
+? open the story about the bakery => click New bakery on Elm Street, click Read more@2
+? read the storm story => click Storm closes the harbour, click Read more
+? will it rain tomorrow => click Weather, look
+? show the football results => click Sports
+? save this page => look, click File
+? make the letters larger => look, click View
+? subscribe to the paper => look
+? share it with Anna => look, click File
+? who wrote this => look
+
+== Chatter | app.chatter | Anna | held back
+menus: Apple, Chatter, File, Edit, View, Window, Help
+text: Anna
+text: See you at eight!
+text: Tom
+text: The invoice is attached
+text: Climbing group
+text: Who brings the rope?
+heading: Anna
+text: Today
+text: Are you coming tonight?
+text: Typing…
+field: Message, empty
+? open the chat with Tom => click Tom, click The invoice is attached
+? go to the sports people => click Climbing group, click Who brings the rope?
+? call her => look
+? send a photo => look
+? mute this chat => look
+? block this person => look
+? find an old message => look, click Edit
+? Type see you there into the message field => type Message, empty = see you there
+
+== Bank Notes | app.notes2 | Rapor | held back
+menus: Apple, Bank Notes, Dosya, Düzen, Görünüm, Yardım
+text: Özet
+text: Harcamalar
+text: Gelir
+text: Ayarlar
+heading: Özet
+text: Bu ay
+button: Dışa aktar
+? open the settings => click Ayarlar
+? show my spending => click Harcamalar
+? go to the overview => click Özet
+? show my income => click Gelir
+? export it => click Dışa aktar
+? undo that => look, click Düzen
+? print the report => look, click Dosya
+? close the window => look
+? sort it by date => look
+
+== Mailbox | app.mailbox | Inbox | held back
+menus: Apple, Mailbox, File, Edit, View, Message, Window, Help
+text: Inbox
+text: Sent
+text: Drafts
+text: Junk
+text: Bin
+heading: Inbox
+text: Grandma
+text: Sunday lunch
+text: Electric company
+text: Your bill for November
+text: Gym
+text: We miss you
+button: Compose
+field: Search, empty
+? show my spam => click Junk
+? go to unfinished mails => click Drafts
+? show what I threw away => click Bin
+? open the message about the power costs => click Electric company, click Your bill for November
+? show the one about eating together => click Sunday lunch, click Grandma
+? answer it => look
+? put a star on it => look
+? mark everything as read => look, click Message
+? attach a photo => look
+? make the window bigger => look, click Window
+
+== Tasks | app.tasks | Today | held back
+menus: Apple, Tasks, File, Edit, View, Window, Help
+text: Today
+text: Planned
+text: Finished
+text: Household
+text: Office
+heading: Today
+text: Buy light bulbs
+text: Call the plumber
+text: Water the plants
+button: Add
+? show what I already did => click Finished
+? go to the work list => click Office
+? show the chores at home => click Household
+? open the one about the garden => click Water the plants
+? show the upcoming ones => click Planned
+? remind me an hour earlier => look
+? sort by importance => look
+? change the color => look
+? send the list to Ben => look
+? undo the last change => look, click Edit
+
+== Fotos | app.fotos | Alben | held back
+menus: Apple, Fotos, Ablage, Bearbeiten, Darstellung, Fenster, Hilfe
+text: Mediathek
+text: Favoriten
+text: Alben
+text: Zuletzt gelöscht
+text: Familie
+text: Urlaub
+text: Haustiere
+heading: Alben
+button: Importieren
+? show my favorites => click Favoriten
+? show the deleted ones => click Zuletzt gelöscht
+? open the holiday album => click Urlaub
+? show the pets => click Haustiere
+? show my family => click Familie
+? rotate it => look
+? make it black and white => look
+? crop this => look
+? start a slideshow => look
+? print it => look, click Ablage
+
+== Reader | app.reader | Library | held back
+menus: Apple, Reader, File, Edit, View, Window, Help
+text: Reading Now
+text: Wish List
+text: Audiobooks
+heading: Library
+text: The Long Winter
+text: Cooking for Two
+text: A Short History of Maps
+text: 63% read
+? open the recipe book => click Cooking for Two
+? continue with my current book => click Reading Now
+? show the ones I can listen to => click Audiobooks
+? show what I want to buy => click Wish List
+? turn the page => look
+? read it out loud => look
+? make the letters larger => look, click View
+? leave a bookmark here => look
+? how many pages are left => look

@@ -1,0 +1,100 @@
+What should be picked from all commands of an app, when nothing on its screen fits? The format is that
+of pick.txt, and "in Menu: one; two" stands for the commands of one menu. "look" means that no menu
+has it.
+
+== TextEdit | com.apple.TextEdit | menus
+in File: New; Open…; Close; Save…; Duplicate; Rename…; Move To…; Revert To › Last Opened; Share…; Export as PDF…; Show Properties; Page Setup…; Print…
+in Edit: Undo Typing; Cut; Copy; Paste; Paste and Match Style; Delete; Select All; Insert › Line Break; Insert › Page Break; Add Link…; Find › Find…; Find › Find and Replace…; Find › Find Next; Spelling and Grammar › Show Spelling and Grammar; Spelling and Grammar › Check Document Now; Substitutions › Smart Quotes; Transformations › Make Upper Case; Transformations › Make Lower Case; Speech › Start Speaking; AutoFill › Contact…; Start Dictation…; Emoji & Symbols
+in Format: Font › Show Fonts; Font › Bold; Font › Italic; Font › Underline; Font › Outline; Font › Bigger; Font › Smaller; Font › Copy Style; Text › Align Left; Text › Center; Text › Justify; Text › Align Right; Text › Show Ruler; Make Plain Text; Prevent Editing; Wrap to Page
+in View: Show Tab Bar; Show All Tabs; Actual Size; Zoom In; Zoom Out; Use Dark Background for Windows; Enter Full Screen
+in Window: Minimize; Zoom; Fill; Center; Move & Resize › Left; Move & Resize › Right; Bring All to Front
+? read it out loud => click Edit › Speech › Start Speaking
+? make everything bigger => click View › Zoom In, click Format › Font › Bigger
+? turn this into a pdf => click File › Export as PDF…
+? print this letter => click File › Print…
+? put it all in capital letters => click Edit › Transformations › Make Upper Case
+? replace every Ada with Eve => click Edit › Find › Find and Replace…
+? put the window on the left half => click Window › Move & Resize › Left
+? make a copy of this document => click File › Duplicate
+? fill the whole screen => click View › Enter Full Screen, click Window › Fill
+? check my spelling => click Edit › Spelling and Grammar › Check Document Now, click Edit › Spelling and Grammar › Show Spelling and Grammar
+? play some music => look
+? translate this to German => look
+? count the words => look
+? turn on the wifi => look
+? delete the second line => look
+? reply to Sam => look
+? add a table => look
+? what is the weather => look
+? log in => look
+? make the background green => look
+
+== Safari | com.apple.Safari | menus
+in File: New Window; New Private Window; New Tab; Open File…; Open Location…; Close Window; Close Tab; Save As…; Share…; Export as PDF…; Import Browsing Data…; Print…
+in Edit: Undo; Cut; Copy; Paste; Delete; Select All; AutoFill Form…; Find › Find…; Find › Find Next; Spelling and Grammar › Check Document Now; Speech › Start Speaking; Start Dictation…; Emoji & Symbols
+in View: Hide Tab Bar; Show Tab Overview; Show Sidebar; Show Bookmarks Sidebar; Show Reading List Sidebar; Hide Toolbar; Customize Toolbar…; Hide Status Bar; Reload Page; Actual Size; Zoom In; Zoom Out; Translation › Preferred Languages…; Enter Full Screen
+in Window: Minimize; Zoom; Fill; Center; Show Previous Tab; Show Next Tab; Move Tab to New Window; Merge All Windows; Pin Tab; Duplicate Tab; Mute This Tab; Mute Other Tabs; Bring All to Front
+? make everything on this page bigger => click View › Zoom In
+? make the text on this page smaller => click View › Zoom Out
+? silence this tab => click Window › Mute This Tab
+? open a window that remembers nothing => click File › New Private Window
+? refresh => click View › Reload Page
+? keep this tab at the front of the row => click Window › Pin Tab
+? keep this page as a pdf => click File › Export as PDF…
+? look for a word on this page => click Edit › Find › Find…
+? go to the home page => look
+? edit this playlist => look
+? skip this song => look
+? add the lamp to my basket => look
+? turn off javascript => look
+? log out => look
+? pause the video => look
+? book a table for two => look
+? change my password => look
+? show only blue shoes => look
+
+== Finder | com.apple.finder | menus | held back
+in File: New Finder Window; New Folder; New Folder with Selection (1 Item); New Smart Folder; New Tab; Open; Close Window; Get Info; Rename; Compress "Letters"; Duplicate; Make Alias; Quick Look "Letters"; Print; Share…; Move to Trash; Eject; Find
+in Edit: Undo; Cut; Copy; Paste; Select All; Show Clipboard; Start Dictation…; Emoji & Symbols
+in View: as Icons; as List; as Columns; as Gallery; Use Groups; Sort By › Name; Sort By › Kind; Sort By › Date Modified; Sort By › Size; Clean Up; Hide Sidebar; Show Preview; Hide Toolbar; Show All Tabs; Show Tab Bar; Show Path Bar; Show Status Bar; Show View Options; Enter Full Screen
+in Go: Back; Enclosing Folder; Recents; Documents; Desktop; Downloads; Home; Computer; AirDrop; Network; iCloud Drive; Shared; Applications; Utilities; Go to Folder…; Connect to Server…
+in Window: Minimize; Zoom; Fill; Center; Show Previous Tab; Show Next Tab; Merge All Windows; Bring All to Front
+? zip this folder => click File › Compress "Letters"
+? put the biggest files first => click View › Sort By › Size
+? how big is this folder => click File › Get Info
+? go one folder up => click Go › Enclosing Folder
+? show where this folder is at the bottom => click View › Show Path Bar
+? put the newest first => click View › Sort By › Date Modified
+? send this over AirDrop => click Go › AirDrop, click File › Share…
+? throw it away => click File › Move to Trash
+? play the slideshow => look
+? turn on dark mode => look
+? update my Mac => look
+? write a letter to Sam => look
+? make the text bold => look
+? install the update => look
+? call Ada => look
+? set a timer for ten minutes => look
+
+== Notes | com.apple.Notes | menus | held back
+in File: New Note; New Folder; New Smart Folder; Close; Share Note; Lock Note; Pin Note; Duplicate Note; Export as › PDF…; Import to Notes…; Print…
+in Edit: Undo; Redo; Cut; Copy; Paste; Paste and Match Style; Select All; Attach File…; Add Link…; Rename Attachment…; Find › Note List Search…; Find › Find in Note…; Spelling and Grammar › Check Document Now; Speech › Start Speaking; Start Dictation…; Emoji & Symbols
+in Format: Title; Heading; Subheading; Body; Monostyled; Bulleted List; Dashed List; Numbered List; Block Quote; Checklist; Mark as Checked; More › Check All; Move List Item › Up; Move List Item › Down; Table; Font › Bold; Font › Italic; Font › Strikethrough; Text › Center; Indentation › Increase
+in View: as List; as Gallery; Show Folders; Show Attachments Browser; Show Note Count; Zoom In; Zoom Out; Actual Size; Enter Full Screen
+in Window: Minimize; Zoom; Fill; Center; Open Note in New Window; Bring All to Front
+? protect this note with a password => click File › Lock Note
+? keep this note at the top => click File › Pin Note
+? put a picture from my disk in it => click Edit › Attach File…
+? number these lines => click Format › Numbered List
+? let Ada see this note too => click File › Share Note
+? read this to me => click Edit › Speech › Start Speaking
+? larger letters please => click View › Zoom In
+? tick everything => click Format › More › Check All
+? play the next song => look
+? reload the page => look
+? send an email to Sam => look
+? make the text red => look
+? add a meeting on Monday => look
+? translate this => look
+? buy milk => look
+? empty the trash => look

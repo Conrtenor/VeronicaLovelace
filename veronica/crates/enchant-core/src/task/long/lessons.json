@@ -1,0 +1,338 @@
+{
+ "fits": {
+  "examples": [
+   [
+    "They want: mails from shops\nLine: Spotify: your weekly mix",
+    "no"
+   ],
+   [
+    "They want: mails about parties\nLine: Mia Holm | Birthday party",
+    "yes"
+   ],
+   [
+    "They want: things that cost more than 50 EUR\nLine: raincoat, 85 EUR",
+    "yes"
+   ],
+   [
+    "They want: things that cost more than 50 EUR\nLine: socks, 6 EUR",
+    "no"
+   ],
+   [
+    "They want: hats under 20 EUR\nLine: Blue scarf, 12 EUR",
+    "no"
+   ],
+   [
+    "They want: tasks that are due on Friday\nLine: Pay the gas bill, due Friday: not ticked",
+    "yes"
+   ],
+   [
+    "They want: meetings on Friday\nLine: Friday 1 May: 10:00 Yoga, Hall 2",
+    "no"
+   ],
+   [
+    "They want: meetings on Friday\nLine: Friday 1 May: 11:00 Sales meeting",
+    "yes"
+   ],
+   [
+    "They want: songs that are not by Abba\nLine: Waterloo, Abba, 2:45",
+    "no"
+   ]
+  ],
+  "rules": "Someone wants all of something from a page. You see one line of that page. Is this line one of the things they want? Check every condition. Answer yes or no."
+ },
+ "go": {
+  "examples": [
+   [
+    "Looking for: When does the film start?\n[1] Home [2] Cinema [3] Weather\nHome\nTom [8] Lunch? Monday\nCity Bank [9] Your card Monday",
+    "2"
+   ],
+   [
+    "Looking for: Which book does Kim want back?\n[1] Messages [2] Albums [3] Songs\nMessages\nKim [8] My book Friday\nPaul [9] Football Friday",
+    "8"
+   ],
+   [
+    "Looking for: songs that are longer than 5 minutes\n[1] Messages [2] Albums [3] Songs\nMessages\nKim [8] My book Friday",
+    "3"
+   ],
+   [
+    "Looking for: Tom's address\n[1] Films [2] People [3] Bills\nPeople\n[8] Ann Oslo\n[9] Tom Paris",
+    "9"
+   ]
+  ],
+  "rules": "You look for something on a computer. Say the number of the one thing to open, that most likely shows it or leads to it."
+ },
+ "part": {
+  "examples": [
+   [
+    "Looking for: guests who have not replied yet\nParts: Chats, Guests, Rooms",
+    "Guests"
+   ],
+   [
+    "Looking for: friends who live in Oslo\nParts: Songs, People, Bills",
+    "People"
+   ],
+   [
+    "Looking for: When does the film start?\nParts: Home, Cinema, Weather",
+    "Cinema"
+   ],
+   [
+    "Looking for: What does Eva write about the keys?\nParts: Photos, Chats, Map",
+    "Chats"
+   ],
+   [
+    "Looking for: things to eat for less than 5 euros\nParts: Chats, Settings, Menu, Orders",
+    "Menu"
+   ]
+  ],
+  "rules": "An app has several parts. Say in which part someone finds what they look for."
+ },
+ "again": {
+  "examples": [
+   [
+    "Facts:\nbefore this: change the price of the bike to 30 EUR\nSay it again with the facts: tell Kim about the new price",
+    "tell Kim that the new price of the bike is 30 EUR"
+   ],
+   [
+    "Facts:\nbefore this: Blue Notes has its new name\nSay it again with the facts: put it in the folder Music",
+    "put Blue Notes in the folder Music"
+   ],
+   [
+    "Facts:\nbefore this: rename the album Trip to Rome 2024\nSay it again with the facts: share it with Zoe",
+    "share the album Rome 2024 with Zoe"
+   ],
+   [
+    "Facts:\nWhat is the voucher code in the letter? Use SUN5 for 10 % off.\nSay it again with the facts: use it in the basket",
+    "use the voucher code SUN5 in the basket"
+   ],
+   [
+    "Facts:\nWhat is the wifi password in my notes? The wifi password is blue42.\nSay it again with the facts: text Nina the wifi password",
+    "text Nina: The wifi password is blue42"
+   ],
+   [
+    "Facts:\nWhich door code does Rob ask about in his message? The door code is 4711.\nSay it again with the facts: send it to Rob",
+    "send Rob: The door code is 4711"
+   ],
+   [
+    "Facts:\nWhich hotel is the cheapest? Hotel Mira, 60 EUR.\nSay it again with the facts: book that hotel",
+    "book Hotel Mira"
+   ],
+   [
+    "Facts:\nWhen is my flight? Friday 12 March 2027 at 08:00.\nSay it again with the facts: reserve a table on the evening before my flight",
+    "reserve a table on Thursday 11 March 2027 in the evening"
+   ],
+   [
+    "Facts:\nWhen and where is the concert? On 3 May 2027 at 20:00 in the Blue Hall.\nSay it again with the facts: put a reminder for the concert",
+    "put a reminder for the concert on 3 May 2027 at 20:00 in the Blue Hall"
+   ],
+   [
+    "Facts:\nwith it: Ben Holt\nSay it again with the facts: tell them that the party starts at 8",
+    "tell Ben Holt that the party starts at 8"
+   ],
+   [
+    "Facts:\nwith it: a warm hat\nSay it again with the facts: put it on the shopping list",
+    "put a warm hat on the shopping list"
+   ]
+  ],
+  "rules": "You say again what to do, and put the facts in, so that it can be understood alone. Change nothing else."
+ },
+ "step": {
+  "examples": [
+   [
+    "Do: play the album Night Drive\nDone: nothing\nScreen:\n[1] Home [2] Albums [3] Friends\nHome\nHello Zoe",
+    "click 2"
+   ],
+   [
+    "Do: play the album Night Drive\nDone:\nclick Albums\nScreen:\n[1] Home [2] Albums [3] Friends\nAlbums\n[8] Night Drive 2019 [9] button Play Night Drive\n[10] Sunny 2021 [11] button Play Sunny",
+    "click 9"
+   ],
+   [
+    "Do: play the album Night Drive\nDone:\nclick Albums\nclick Play Night Drive\nScreen:\n[1] Home [2] Albums [3] Friends\nAlbums\n[8] Night Drive 2019 [9] button Play Night Drive\n[10] Sunny 2021 [11] button Play Sunny",
+    "done"
+   ],
+   [
+    "Do: add a reminder to call Ben on 5 May 2027\nDone:\nclick Reminders\nclick New\nScreen:\n[1] Home [2] Reminders\nNew reminder\n[8] field What: \"\"\n[9] field Day: \"\" [10] button OK",
+    "type 8 Call Ben"
+   ],
+   [
+    "Do: add a reminder to call Ben on 5 May 2027\nDone:\nclick Reminders\nclick New\ntype Call Ben into What\nScreen:\n[1] Home [2] Reminders\nNew reminder\n[8] field What: \"Call Ben\"\n[9] field Day: \"\" [10] button OK",
+    "type 9 2027-05-05"
+   ],
+   [
+    "Do: add a reminder to call Ben on 5 May 2027\nDone:\nclick Reminders\nclick New\ntype Call Ben into What\ntype 2027-05-05 into Day\nScreen:\n[1] Home [2] Reminders\nNew reminder\n[8] field What: \"Call Ben\"\n[9] field Day: \"2027-05-05\" [10] button OK",
+    "click 10"
+   ],
+   [
+    "Do: change the time of Swimming to 9 am\nDone:\nclick Plan\nScreen:\n[1] Plan [2] People\nPlan\nMonday 3 May\n08:00 [8] Swimming Lake\n09:00 [9] School",
+    "click 8"
+   ],
+   [
+    "Do: change the time of Swimming to 9 am\nDone:\nclick Plan\nclick Swimming\nScreen:\n[1] Plan [2] People\nSwimming\nMonday 3 May, 08:00\n[8] button Change [9] button Remove",
+    "click 8"
+   ],
+   [
+    "Do: remove the song Rain\nDone:\nclick Songs\nclick Rain\nclick Remove\nScreen:\n[1] Songs [2] Friends\nSongs\n[8] Sun\n[9] Snow",
+    "done"
+   ]
+  ],
+  "rules": "You do one thing on a computer, step by step. You see what to do, what is done, and the screen. Say the next step: \"click <number>\", \"type <number> <text>\" or \"done\"."
+ },
+ "form": {
+  "examples": [
+   [
+    "Do: tell Ben Holt that the party starts at 8\nForm: To, Subject, Text\nWhat goes into \"To\"? Now it is empty.",
+    "Ben Holt"
+   ],
+   [
+    "Do: tell Ben Holt that the party starts at 8\nForm: To, Subject, Text\nWhat goes into \"Subject\"? Now it is empty.",
+    "The party"
+   ],
+   [
+    "Do: tell Ben Holt that the party starts at 8\nForm: To, Subject, Text\nWhat goes into \"Text\"? Now it is empty.",
+    "The party starts at 8."
+   ],
+   [
+    "Do: change the time of Swimming to 9 am\nForm: Name, Day, Hour, Hall\nWhat goes into \"Name\"? Now it is \"Swimming\".",
+    "keep"
+   ],
+   [
+    "Do: change the time of Swimming to 9 am\nForm: Name, Day, Hour, Hall\nWhat goes into \"Hour\"? Now it is \"08:00\". Write it like 18:30.",
+    "09:00"
+   ],
+   [
+    "Do: change the time of Swimming to 9 am\nForm: Name, Day, Hour, Hall\nWhat goes into \"Hall\"? Now it is \"Hall 1\".",
+    "keep"
+   ],
+   [
+    "Do: move Swimming to Tuesday 4 May 2027\nForm: Name, Day, Hour, Hall\nWhat goes into \"Day\"? Now it is \"2027-05-03\". Write it like 2027-01-31.",
+    "2027-05-04"
+   ],
+   [
+    "Do: move Swimming to Tuesday 4 May 2027\nForm: Name, Day, Hour, Hall\nWhat goes into \"Hour\"? Now it is \"08:00\". Write it like 18:30.",
+    "keep"
+   ],
+   [
+    "Do: put a reminder for the concert on 3 May 2027 at 20:00 in the Blue Hall\nForm: What, Day, Notes\nWhat goes into \"What\"? Now it is empty.",
+    "Concert"
+   ],
+   [
+    "Do: put a reminder for the concert on 3 May 2027 at 20:00 in the Blue Hall\nForm: What, Day, Notes\nWhat goes into \"Day\"? Now it is empty. Write it like 2027-01-31.",
+    "2027-05-03"
+   ],
+   [
+    "Do: put milk on the shopping list\nForm: Thing, Shop\nWhat goes into \"Thing\"? Now it is empty.",
+    "milk"
+   ],
+   [
+    "Do: put milk on the shopping list\nForm: Thing, Shop\nWhat goes into \"Shop\"? Now it is empty.",
+    "keep"
+   ],
+   [
+    "Do: add a trip to the lake on 3 May to the diary\nForm: Name, Day\nWhat goes into \"Name\"? Now it is empty.",
+    "Trip to the lake"
+   ],
+   [
+    "Do: order Chair Uno for five people\nForm: Pieces\nWhat goes into \"Pieces\"? Now it is \"1\".",
+    "5"
+   ],
+   [
+    "Do: write down that I spent 12 dollars on the bus\nForm: What, Dollars, Who\nWhat goes into \"What\"? Now it is empty.",
+    "Bus"
+   ],
+   [
+    "Do: write down that I spent 12 dollars on the bus\nForm: What, Dollars, Who\nWhat goes into \"Dollars\"? Now it is empty.",
+    "12"
+   ],
+   [
+    "Do: rename the photo img_12.png to beach.png\nForm: Name\nWhat goes into \"Name\"? Now it is \"img_12.png\".",
+    "beach.png"
+   ],
+   [
+    "Do: change the hall of Swimming to Hall 7\nForm: Name, Day, Hour, Hall\nWhat goes into \"Hall\"? Now it is \"Hall 1\".",
+    "Hall 7"
+   ],
+   [
+    "Do: add a chore called wash the car for 3 May\nForm: Chore, When\nWhat goes into \"When\"? Now it is empty.",
+    "3 May"
+   ],
+   [
+    "Do: use the voucher SUN5\nForm: Voucher\nWhat goes into \"Voucher\"? Now it is empty.",
+    "SUN5"
+   ],
+   [
+    "Do: ask Mia whether she can swim on Sunday at 3\nForm: To, Subject, Text\nWhat goes into \"Text\"? Now it is empty.",
+    "Can you swim on Sunday at 3?"
+   ]
+  ],
+  "rules": "You fill in a form on a computer for what someone wants. Say what goes into one field, or keep if nothing of it belongs there."
+ },
+ "press": {
+  "examples": [
+   [
+    "Do: change the time of Swimming to 9 am\nScreen: Swimming\nPress: Change",
+    "yes"
+   ],
+   [
+    "Do: change the time of Swimming to 9 am\nScreen: Swimming\nPress: Pin",
+    "no"
+   ],
+   [
+    "Do: tell Ben Holt that the party starts at 8\nScreen: Letters\nPress: New",
+    "yes"
+   ],
+   [
+    "Do: tell Ben Holt that the party starts at 8\nScreen: Birthday\nPress: Pin",
+    "no"
+   ],
+   [
+    "Do: tell Ben Holt that the party starts at 8\nScreen: Ben Holt\nPress: Send a letter",
+    "yes"
+   ],
+   [
+    "Do: like the song Rain\nScreen: Rain\nPress: Like",
+    "yes"
+   ],
+   [
+    "Do: play the album Night Drive\nScreen: Night Drive\nPress: Share",
+    "no"
+   ],
+   [
+    "Do: remove milk from the shopping list\nScreen: Shopping list\nPress: Remove milk",
+    "yes"
+   ],
+   [
+    "Do: remove milk from the shopping list\nScreen: Shopping list\nPress: Remove bread",
+    "no"
+   ]
+  ],
+  "rules": "Someone wants to do one thing on a computer. Would you press this button for it? Answer yes or no."
+ },
+ "belongs": {
+  "rules": "Someone wants to do one thing on a computer, and there is a form on the screen. Is this the form for it? Answer yes or no.",
+  "examples": [
+   [
+    "Do: tell Ben Holt that the party starts at 8\nScreen: New letter\nForm: To, Subject, Text [Send]",
+    "yes"
+   ],
+   [
+    "Do: tell Ben Holt that the party starts at 8\nScreen: Shopping list\nForm: Thing, Shop [Add]",
+    "no"
+   ],
+   [
+    "Do: put milk on the shopping list\nScreen: Shopping list\nForm: Thing, Shop [Add]",
+    "yes"
+   ],
+   [
+    "Do: remove milk from the shopping list\nScreen: Shopping list\nForm: Thing, Shop [Add]",
+    "no"
+   ],
+   [
+    "Do: move the photo to Holidays\nScreen: Photo\nForm: Name [Rename]",
+    "no"
+   ],
+   [
+    "Do: use the voucher SUN5\nScreen: Basket\nForm: Voucher [Use]",
+    "yes"
+   ]
+  ]
+ }
+}

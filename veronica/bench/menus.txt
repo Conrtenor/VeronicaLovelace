@@ -1,0 +1,256 @@
+What should be picked from the commands in one closed menu? The format is that of pick.txt.
+Half of the requests want something that is not in that menu.
+
+== Safari | com.apple.Safari | View menu
+menu item: View › Hide Tab Bar
+menu item: View › Show Tab Overview
+menu item: View › Show Sidebar
+menu item: View › Show Bookmarks Sidebar
+menu item: View › Show Reading List Sidebar
+menu item: View › Hide Toolbar
+menu item: View › Customize Toolbar…
+menu item: View › Hide Status Bar
+menu item: View › Reload Page
+menu item: View › Actual Size
+menu item: View › Zoom In
+menu item: View › Zoom Out
+menu item: View › Translation › Preferred Languages…
+menu item: View › Enter Full Screen
+? make everything bigger => click View › Zoom In
+? make the text on this page smaller => click View › Zoom Out
+? back to the normal size => click View › Actual Size
+? refresh the page => click View › Reload Page
+? fill the whole screen => click View › Enter Full Screen
+? show me all my tabs => click View › Show Tab Overview
+? show my bookmarks at the side => click View › Show Bookmarks Sidebar
+? go to the home page => look
+? download this page => look
+? turn off javascript => look
+? mute this tab => look
+? change the background color => look
+? Edit this playlist => look
+
+== TextEdit | com.apple.TextEdit | Format menu
+menu item: Format › Font › Show Fonts
+menu item: Format › Font › Bold
+menu item: Format › Font › Italic
+menu item: Format › Font › Underline
+menu item: Format › Font › Outline
+menu item: Format › Font › Bigger
+menu item: Format › Font › Smaller
+menu item: Format › Font › Copy Style
+menu item: Format › Text › Align Left
+menu item: Format › Text › Center
+menu item: Format › Text › Justify
+menu item: Format › Text › Align Right
+menu item: Format › Text › Show Ruler
+menu item: Format › Make Plain Text
+menu item: Format › Prevent Editing
+menu item: Format › Wrap to Page
+? make this bold => click Format › Font › Bold
+? make the letters larger => click Format › Font › Bigger
+? put the text in the middle => click Format › Text › Center
+? push the text to the right => click Format › Text › Align Right
+? remove all the formatting => click Format › Make Plain Text
+? lock this document so nobody changes it => click Format › Prevent Editing
+? make the text red => look
+? insert a picture => look
+? check the spelling => look
+? count the words => look
+? add a page number => look
+
+== TextEdit | com.apple.TextEdit | Edit menu
+menu item: Edit › Undo Typing
+menu item: Edit › Cut
+menu item: Edit › Copy
+menu item: Edit › Paste
+menu item: Edit › Paste and Match Style
+menu item: Edit › Delete
+menu item: Edit › Select All
+menu item: Edit › Insert › Line Break
+menu item: Edit › Insert › Page Break
+menu item: Edit › Add Link…
+menu item: Edit › Find › Find…
+menu item: Edit › Find › Find and Replace…
+menu item: Edit › Spelling and Grammar › Check Document Now
+menu item: Edit › Speech › Start Speaking
+menu item: Edit › Start Dictation…
+menu item: Edit › Emoji & Symbols
+? take back what I just typed => click Edit › Undo Typing
+? read it out loud => click Edit › Speech › Start Speaking
+? put in a smiley => click Edit › Emoji & Symbols
+? start a new page here => click Edit › Insert › Page Break
+? check my spelling => click Edit › Spelling and Grammar › Check Document Now
+? make it bold => look
+? print this => look
+? save it => look
+? Edit this playlist => look
+? edit the title => look
+
+== Finder | com.apple.finder | File menu | held back
+menu item: File › New Finder Window
+menu item: File › New Folder
+menu item: File › New Folder with Selection (1 Item)
+menu item: File › New Smart Folder
+menu item: File › New Tab
+menu item: File › Open
+menu item: File › Close Window
+menu item: File › Get Info
+menu item: File › Rename
+menu item: File › Compress "Letters"
+menu item: File › Duplicate
+menu item: File › Make Alias
+menu item: File › Quick Look "Letters"
+menu item: File › Print
+menu item: File › Share…
+menu item: File › Move to Trash
+menu item: File › Find
+? zip this folder => click File › Compress "Letters"
+? make a copy of it => click File › Duplicate
+? give it another name => click File › Rename
+? how big is this folder => click File › Get Info
+? throw it away => click File › Move to Trash
+? sort by name => look
+? connect to a server => look
+? empty the trash => look
+? show hidden files => look
+? copy the path => look
+
+== Preview | com.apple.Preview | Tools menu | held back
+menu item: Tools › Show Inspector
+menu item: Tools › Show Magnifier
+menu item: Tools › Adjust Color…
+menu item: Tools › Adjust Size…
+menu item: Tools › Text Selection
+menu item: Tools › Rectangular Selection
+menu item: Tools › Redact
+menu item: Tools › Annotate › Highlight Text
+menu item: Tools › Annotate › Rectangle
+menu item: Tools › Annotate › Arrow
+menu item: Tools › Annotate › Text
+menu item: Tools › Annotate › Signature › Manage Signatures…
+menu item: Tools › Add Bookmark
+menu item: Tools › Rotate Left
+menu item: Tools › Rotate Right
+menu item: Tools › Flip Horizontal
+menu item: Tools › Flip Vertical
+menu item: Tools › Crop
+? turn it to the right => click Tools › Rotate Right
+? mirror the picture => click Tools › Flip Horizontal
+? make the picture smaller => click Tools › Adjust Size…
+? draw an arrow => click Tools › Annotate › Arrow
+? make it brighter => click Tools › Adjust Color…
+? save it as a pdf => look
+? send this to Ada => look
+? go to the next page => look
+? play the slideshow => look
+? remove the background => look
+
+== Notes | com.apple.Notes | Format menu | held back
+menu item: Format › Title
+menu item: Format › Heading
+menu item: Format › Subheading
+menu item: Format › Body
+menu item: Format › Monostyled
+menu item: Format › Bulleted List
+menu item: Format › Dashed List
+menu item: Format › Numbered List
+menu item: Format › Block Quote
+menu item: Format › Checklist
+menu item: Format › Mark as Checked
+menu item: Format › Move List Item › Up
+menu item: Format › Move List Item › Down
+menu item: Format › Table
+menu item: Format › Font › Bold
+menu item: Format › Font › Italic
+menu item: Format › Font › Strikethrough
+menu item: Format › Indentation › Increase
+menu item: Format › Indentation › Decrease
+? make a to-do list => click Format › Checklist
+? number these lines => click Format › Numbered List
+? cross this out => click Format › Font › Strikethrough
+? tick it off => click Format › Mark as Checked
+? make a new note => look
+? lock this note => look
+? add a photo => look
+? share it with Ada => look
+? pin this note => look
+
+== Mail | com.apple.mail | Message menu | held back
+menu item: Message › Send
+menu item: Message › Send Again
+menu item: Message › Reply
+menu item: Message › Reply All
+menu item: Message › Forward
+menu item: Message › Forward as Attachment
+menu item: Message › Redirect
+menu item: Message › Mark › As Unread
+menu item: Message › Mark › As Junk Mail
+menu item: Message › Flag › Red
+menu item: Message › Mute
+menu item: Message › Block Sender
+menu item: Message › Archive
+menu item: Message › Move to › Drafts
+menu item: Message › Apply Rules
+? answer everyone => click Message › Reply All
+? pass this mail on to someone else => click Message › Forward
+? mark it as not read => click Message › Mark › As Unread
+? this is spam => click Message › Mark › As Junk Mail
+? never let this person write to me again => click Message › Block Sender
+? put a red flag on it => click Message › Flag › Red
+? write a new mail => look
+? delete this mail => look
+? add a picture to it => look
+? check for new mail => look
+? search for mails from Ada => look
+
+== Photos | com.apple.Photos | Image menu | held back
+menu item: Image › Show Edit Tools
+menu item: Image › Slideshow
+menu item: Image › Rotate Clockwise
+menu item: Image › Adjust Date and Time…
+menu item: Image › Location › Assign Location…
+menu item: Image › Location › Hide Location
+menu item: Image › Add to Favorites
+menu item: Image › Hide 1 Photo
+menu item: Image › Duplicate 1 Photo
+menu item: Image › Copy Edits
+menu item: Image › Revert to Original
+menu item: Image › Delete 1 Photo
+? I love this one => click Image › Add to Favorites
+? undo all the changes to this photo => click Image › Revert to Original
+? get rid of this photo => click Image › Delete 1 Photo
+? change the day it was taken => click Image › Adjust Date and Time…
+? show them one after another => click Image › Slideshow
+? make a new album => look
+? print this photo => look
+? send it to Ada => look
+? import photos from my camera => look
+? show only the videos => look
+
+== Calendar | com.apple.iCal | View menu | held back
+menu item: View › By Day
+menu item: View › By Week
+menu item: View › By Month
+menu item: View › By Year
+menu item: View › Next
+menu item: View › Previous
+menu item: View › Go to Today
+menu item: View › Go to Date…
+menu item: View › Show Declined Events
+menu item: View › Show Calendar List
+menu item: View › Show Notifications
+menu item: View › Refresh Calendars
+menu item: View › Make Text Bigger
+menu item: View › Make Text Smaller
+menu item: View › Enter Full Screen
+? show the whole month => click View › By Month
+? what is on today => click View › Go to Today
+? show one week => click View › By Week
+? jump to the third of May => click View › Go to Date…
+? larger letters please => click View › Make Text Bigger
+? add a meeting with Sam => look
+? delete this event => look
+? share my calendar => look
+? change the color of this calendar => look
+? invite Ada to this => look

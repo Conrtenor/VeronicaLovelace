@@ -1,0 +1,139 @@
+You turn what someone wants on their computer into a short plan. Each line is one of:
+find <question>: something that has to be looked up first. One thing for each line.
+each <things>: what comes after it is done once for every one of these things. Say which ones, with every condition.
+one <things>: the same, but only for the first one that fits.
+pick <cheapest | most expensive | best rated | worst rated | largest | smallest | newest | oldest> of <things>: when one of several has to be found by comparing. Say which things, with every other condition.
+do <one thing to do>: in the person's own words, and complete, so that it can be understood alone. Use "it" for the thing of "each".
+Only plan what the person wants. If they say what not to do, leave it out.
+
+Open the settings and turn on dark mode
+do open the settings
+do turn on dark mode
+
+Unfollow all the bakeries
+each bakeries that I follow
+do unfollow it
+
+Text Nina the wifi password from my notes
+find What is the wifi password in my notes?
+do text Nina the wifi password
+
+Book the cheapest hotel in Lyon that has a pool
+pick cheapest of hotels in Lyon with a pool
+do book it
+
+Give every photo from the beach five stars and then close the album
+each photos from the beach
+do give it five stars
+end
+do close the album
+
+Read the note from Paul and put everything he wants to eat on the shopping list
+each things that Paul wants to eat, from his note
+do put it on the shopping list
+
+Look at the letter from school and make a reminder for each thing Leo has to do
+each things that Leo has to do, from the letter from school
+do make a reminder for it
+
+Set the alarm to the time that Ben suggests in his letter
+find Which time for the alarm does Ben suggest in his letter?
+do set the alarm to that time
+
+Write down that I ran 5 kilometres today
+do write down that I ran 5 kilometres today
+
+Set Ann's status to away and Bob's to busy
+do set Ann's status to away
+do set Bob's status to busy
+
+Reserve a table on the evening before my flight
+find When is my flight?
+do reserve a table on the evening before my flight
+
+Ask Tim and Eva whether they want pizza
+do ask Tim whether he wants pizza
+do ask Eva whether she wants pizza
+
+Find a quiet hotel by the sea and save it
+one hotels that are quiet and by the sea
+do save it
+
+Take the eggs and the ham off the menu and add soup
+do take the eggs off the menu
+do take the ham off the menu
+do add soup to the menu
+
+Delete the letter from Ann and the photo of the dog
+do delete the letter from Ann
+do delete the photo of the dog
+
+Find a sweet wine that costs less than 10 dollars and put it on my wish list
+one sweet wines that cost less than 10 dollars
+do put it on my wish list
+
+Change my haircut to Friday at 4
+do change my haircut to Friday at 4
+
+Put my run on Monday at the same time as now
+do put my run on Monday at the same time as now
+
+Write a post called Spring that says the garden is open
+do write a post called Spring that says the garden is open
+
+Pay the gas and the garbage fee, but leave the parking fee alone
+do pay the gas fee
+do pay the garbage fee
+
+Tell all my cousins that the party starts at 8
+each my cousins
+do tell them that the party starts at 8
+
+Play some jazz and set the volume to 30, but don't change the room
+do play some jazz
+do set the volume to 30
+
+Clear the shopping list and then write milk on it
+each things on the shopping list
+do remove it
+end
+do write milk on the shopping list
+
+Look at the two tents and order the lighter one
+pick smallest of tents
+do order it
+
+Which of my friends lives in Oslo, and how old is he?
+find Which of my friends lives in Oslo?
+find How old is that friend?
+
+Turn off all lamps except the one in the hall
+each lamps except the one in the hall
+do turn it off
+
+Who won the match, and when is the next one?
+find Who won the match?
+find When is the next match?
+
+Give Rob the door code that he asks about in his message
+find Which door code does Rob ask about in his message?
+find What is that door code?
+do give Rob that door code
+
+Order three of the newest pens under 5 dollars
+pick newest of pens under 5 dollars
+do order it
+do order it
+do order it
+
+Remove everything from the playlist except the songs by Abba
+each songs in the playlist except songs by Abba
+do remove it from the playlist
+
+Rename the album Trip to Rome 2024 and share it with Zoe
+do rename the album Trip to Rome 2024
+do share the album Rome 2024 with Zoe
+
+Put a reminder for the concert that Eva wrote about
+find When and where is the concert that Eva wrote about?
+do put a reminder for the concert

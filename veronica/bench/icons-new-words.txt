@@ -1,0 +1,571 @@
+The same buttons, asked for in new words, which were written before any result was seen (round 19).
+
+== Safari | com.apple.Safari | Holiday film
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Holiday film
+text: Day two at the lake
+text: 12:40 / 48:05
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Holiday film, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: round arrow: refresh or rotate
+icon: triangle: play
+icon: round arrow: refresh or rotate
+icon: arrow right: next or skip
+icon: speaker: change the volume or mute
+icon: letters: add or format text
+icon: small window: picture in picture
+icon: screen: show on a TV
+icon: arrows outward: full screen
+? I missed that bit => click round arrow: refresh or rotate
+? let it run => click triangle: play
+? skip the boring part => click round arrow: refresh or rotate@2
+? start the following film => click arrow right: next or skip
+? silence it => click speaker: change the volume or mute
+? I want to read what they say => click letters: add or format text
+? let me watch while I work => click small window: picture in picture
+? put it on the big screen => click screen: show on a TV
+? make the film as large as possible => click arrows outward: full screen
+? buy a ticket => look
+? rate this film => look
+? who made this film => look
+? report a problem => look
+== Safari | com.apple.Safari | Mail from Ben
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Mail from Ben
+text: Shall we meet on Friday?
+text: Best, Ben
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Mail from Ben, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: arrow into a box: download or save
+icon: trash can: delete
+icon: curved arrow left: undo or reply
+icon: curved arrow right: forward or redo
+icon: flag: mark as important
+icon: paperclip: attach a file
+icon: pencil: edit or write
+icon: folder: open or move to a folder
+icon: printer: print
+? store this mail away => click arrow into a box: download or save
+? I do not need this mail => click trash can: delete
+? tell Ben yes => click curved arrow left: undo or reply
+? pass this to my boss => click curved arrow right: forward or redo
+? I have to come back to this => click flag: mark as important
+? add the contract to it => click paperclip: attach a file
+? start a new letter => click pencil: edit or write
+? file it under family => click folder: open or move to a folder
+? I need it in my hands => click printer: print
+? turn on the holiday reply => look
+? find a time to meet => look
+? block Ben => look
+? read it aloud => look
+== Safari | com.apple.Safari | Beach picture
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Beach picture
+text: 4032 x 3024
+text: Taken in June
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Beach picture, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: grid: show as a grid
+icon: round arrow: refresh or rotate
+icon: lines: list or menu
+icon: brush: draw or paint
+icon: letters: add or format text
+icon: curved arrow left: undo or reply
+icon: arrow into a box: download or save
+icon: magnifying glass with a plus: zoom in
+icon: magnifying glass with a minus: zoom out
+? trim the picture => click grid: show as a grid
+? it is sideways => click round arrow: refresh or rotate
+? make it a bit brighter => click lines: list or menu
+? paint a red circle => click brush: draw or paint
+? put a caption on it => click letters: add or format text
+? that was a mistake => click curved arrow left: undo or reply
+? keep this version => click arrow into a box: download or save
+? I want to see the details => click magnifying glass with a plus: zoom in
+? show the whole picture again => click magnifying glass with a minus: zoom out
+? find other pictures of the beach => look
+? order a poster => look
+? hide the picture => look
+? who is in the picture => look
+== Safari | com.apple.Safari | Evening songs
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Evening songs
+text: Harbour Lights
+text: Slow Train
+text: Paper Moon
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Evening songs, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: crossed arrows: shuffle, random order
+icon: arrow left: back
+icon: two bars: pause
+icon: arrow right: next or skip
+icon: arrows in a loop: repeat or refresh
+icon: heart: like
+icon: speaker: change the volume or mute
+icon: plus: add
+? surprise me with the order => click crossed arrows: shuffle, random order
+? the last one was better => click arrow left: back
+? be quiet for a second => click two bars: pause
+? I do not like this one => click arrow right: next or skip
+? play it over and over => click arrows in a loop: repeat or refresh
+? this is my new favourite song => click heart: like
+? I cannot hear it => click speaker: change the volume or mute
+? put another song in => click plus: add
+? who is singing => look
+? slow it down => look
+? set a sleep timer => look
+? buy concert tickets => look
+== Safari | com.apple.Safari | Studio 1
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Letter to Sam
+text: Dear Sam, how are you?
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Studio 1, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: picture: photos
+icon: globe: web or language
+icon: funnel: filter
+icon: chain: link
+icon: dots: more options
+icon: lines: list or menu
+icon: crossed speaker: mute
+icon: two sheets: copy
+icon: microphone: record or speak
+icon: check mark: done or confirm
+icon: person: profile or account
+icon: clock: history or time
+? choose a photo => click picture: photos
+? switch the language => click globe: web or language
+? only show the red ones => click funnel: filter
+? connect it to a web page => click chain: link
+? what else can I do => click dots: more options
+? make bullet points => click lines: list or menu
+? stop the noise => click crossed speaker: mute
+? I need this twice => click two sheets: copy
+? say it instead of typing => click microphone: record or speak
+? yes that is fine => click check mark: done or confirm
+? who am I logged in as => click person: profile or account
+? what did I do yesterday => click clock: history or time
+? measure the distance => look
+? eject the disk => look
+? call a taxi => look
+== Safari | com.apple.Safari | Studio 2
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Letter to Sam
+text: Dear Sam, how are you?
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Studio 2, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: video camera: video call or record a video
+icon: crossed eye: hide
+icon: bars: statistics
+icon: tag: add a label
+icon: paper plane: send
+icon: gift: give a present
+icon: heart: like
+icon: curved arrow left: undo or reply
+icon: round arrow: refresh or rotate
+icon: magnifying glass: search
+icon: arrow out of a box: share or export
+icon: speech bubble: comment or chat
+? film something => click video camera: video call or record a video
+? do not show this => click crossed eye: hide
+? see the numbers as a chart => click bars: statistics
+? give it a label => click tag: add a label
+? off it goes => click paper plane: send
+? give something to a friend => click gift: give a present
+? I love it => click heart: like
+? put it back as it was => click curved arrow left: undo or reply
+? load it again => click round arrow: refresh or rotate
+? look for something => click magnifying glass: search
+? let my sister have this => click arrow out of a box: share or export
+? say something about it => click speech bubble: comment or chat
+? burn a disc => look
+? change the paper size => look
+? pair my watch => look
+== Safari | com.apple.Safari | Studio 3
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Letter to Sam
+text: Dear Sam, how are you?
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Studio 3, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: people: group or contacts
+icon: folder: open or move to a folder
+icon: envelope: mail
+icon: gear: settings
+icon: speaker: change the volume or mute
+icon: bookmark: save for later
+icon: house: home page
+icon: trash can: delete
+icon: triangle: play
+icon: paperclip: attach a file
+icon: camera: take a photo
+icon: map pin: show the place
+? see the whole team => click people: group or contacts
+? where are my documents => click folder: open or move to a folder
+? send a letter => click envelope: mail
+? change how it works => click gear: settings
+? bring back the sound => click speaker: change the volume or mute
+? keep my place => click bookmark: save for later
+? back to where I began => click house: home page
+? throw this out => click trash can: delete
+? begin the video => click triangle: play
+? add a file to it => click paperclip: attach a file
+? take a snapshot => click camera: take a photo
+? where am I => click map pin: show the place
+? translate the text => look
+? spin the globe => look
+? sort by price => look
+== Safari | com.apple.Safari | Studio 4
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Letter to Sam
+text: Dear Sam, how are you?
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Studio 4, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: lock: lock or make private
+icon: arrow left: back
+icon: two bars: pause
+icon: bell: notifications
+icon: star: favorite
+icon: i: information
+icon: plus: add
+icon: calendar: dates and events
+icon: pencil: edit or write
+icon: microphone: record or speak
+icon: eye: show or view
+icon: arrows outward: full screen
+? keep others out => click lock: lock or make private
+? one step back => click arrow left: back
+? freeze it => click two bars: pause
+? warn me when it happens => click bell: notifications
+? add it to my favourites => click star: favorite
+? what is this => click i: information
+? one more please => click plus: add
+? pick a day => click calendar: dates and events
+? fix the spelling => click pencil: edit or write
+? keep it on top => click microphone: record or speak
+? let me look at it first => click eye: show or view
+? use the whole screen => click arrows outward: full screen
+? weigh the parcel => look
+? turn the lights on => look
+? split the bill => look
+== Safari | com.apple.Safari | Music test
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Music test
+text: Morning Rain
+text: Low Tide
+text: Nothing yet
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Music test, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: bell: notifications
+icon: sun: brightness or light mode
+icon: person: profile or account
+icon: house: home page
+icon: folder: open or move to a folder
+icon: microphone: record or speak
+icon: pencil: edit or write
+icon: arrow up: up
+icon: star: favorite
+icon: crossed arrows: shuffle, random order
+icon: arrow left: back
+icon: two bars: pause
+icon: double arrow right: next, skip or fast forward
+icon: arrows in a loop: repeat or refresh
+icon: speaker: change the volume or mute
+? did anything happen => click bell: notifications
+? change my preferences => click sun: brightness or light mode
+? edit my account => click person: profile or account
+? take me to the main page => click house: home page
+? open my files => click folder: open or move to a folder
+? sing something in => click microphone: record or speak
+? change the title => click pencil: edit or write
+? give this list to Eva => click arrow up: up
+? mark it as one of the best => click star: favorite
+? play them in any order => click crossed arrows: shuffle, random order
+? go to the song before => click arrow left: back
+? stop for a moment => click two bars: pause
+? on to the following song => click double arrow right: next, skip or fast forward
+? play the list again and again => click arrows in a loop: repeat or refresh
+? it is too quiet => click speaker: change the volume or mute
+? show the singer => look
+? make it slower => look
+? turn up the bass => look
+== Safari | com.apple.Safari | Workspace 1
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Plan for the summer
+text: Three things to do this week
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Workspace 1, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: quotation marks: quote
+icon: magnifying glass with a minus: zoom out
+icon: thumb down: dislike
+icon: round arrow: refresh or rotate
+icon: envelope: mail
+icon: square: stop
+icon: thumb up: like
+icon: arrow down: down or more
+icon: dot in a circle: record
+icon: flame: popular
+? repeat what they wrote => click quotation marks: quote
+? make it smaller => click magnifying glass with a minus: zoom out
+? I disagree => click thumb down: dislike
+? how is it going => click round arrow: refresh or rotate
+? I have read this mail => click envelope: mail
+? end it now => click square: stop
+? good idea => click thumb up: like
+? show the rest of it => click arrow down: down or more
+? tape this => click dot in a circle: record
+? what is popular => click flame: popular
+? rename the project => look
+? open the camera => look
+? book a room => look
+== Safari | com.apple.Safari | Workspace 2
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Plan for the summer
+text: Three things to do this week
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Workspace 2, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: letters: add or format text
+icon: eraser: erase
+icon: curved arrow right: forward or redo
+icon: magic wand: improve automatically
+icon: box: archive
+icon: arrow into a box: download or save
+icon: terminal: run a command
+icon: curved arrow left: undo or reply
+icon: card: pay
+icon: curved arrow right: forward or redo
+? I need bigger letters => click letters: add or format text
+? wipe this off => click eraser: erase
+? I am leaving => click curved arrow right: forward or redo
+? do something clever with it => click magic wand: improve automatically
+? put it away for later => click box: archive
+? get it onto my computer => click arrow into a box: download or save
+? type a command => click terminal: run a command
+? say something back => click curved arrow left: undo or reply
+? pay for it => click card: pay
+? open it somewhere else => click curved arrow right: forward or redo@2
+? play a sound => look
+? add a friend => look
+? check the spelling => look
+== Safari | com.apple.Safari | Workspace 3
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Plan for the summer
+text: Three things to do this week
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Workspace 3, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: crossed bell: turn off notifications
+icon: magic wand: improve automatically
+icon: arrow up: up
+icon: warning: problems
+icon: arrow right: next or skip
+icon: cloud: online storage
+icon: minus: remove
+icon: clipboard: paste
+icon: key: password
+icon: shield: security
+? do not disturb me => click crossed bell: turn off notifications
+? make it nicer for me => click magic wand: improve automatically
+? to the top => click arrow up: up
+? what went wrong => click warning: problems
+? go on => click arrow right: next or skip
+? save it online => click cloud: online storage
+? one less => click minus: remove
+? insert what I copied => click clipboard: paste
+? enter the code => click key: password
+? is this safe => click shield: security
+? mix two colors => look
+? mute the call => look
+? find a flight => look
+== Safari | com.apple.Safari | Workspace 4
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Plan for the summer
+text: Three things to do this week
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Workspace 4, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: switch: turn on or off
+icon: magnifying glass with a plus: zoom in
+icon: light bulb: tip or idea
+icon: lock: lock or make private
+icon: lines: list or menu
+icon: card: pay
+icon: megaphone: announce
+icon: arrows outward: full screen
+icon: envelope: mail
+? hide the panel on the side => click switch: turn on or off
+? let me see it closer => click magnifying glass with a plus: zoom in
+? give me a tip => click light bulb: tip or idea
+? let everyone in => click lock: lock or make private
+? put numbers in front => click lines: list or menu
+? show what came in => click card: pay
+? announce it => click megaphone: announce
+? back to the normal window size => click arrows outward: full screen
+? fill it with blue => click envelope: mail
+? connect a printer => look
+? set an alarm => look
+? join the call => look
+== Safari | com.apple.Safari | Travel ideas 1
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: A week in Lisbon
+text: Where to stay and what to eat
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Travel ideas 1, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: clock: history or time
+icon: paper plane: send
+icon: clock: history or time
+icon: person: profile or account
+icon: microphone: record or speak
+icon: arrow left: back
+icon: x: close
+icon: lines: list or menu
+icon: crossed speaker: mute
+icon: lines: list or menu
+icon: bell: notifications
+? preview it => click clock: history or time
+? send it now => click paper plane: send
+? show my old trips => click clock: history or time@2
+? my own page please => click person: profile or account
+? I would rather talk => click microphone: record or speak
+? the page before => click arrow left: back
+? shut this => click x: close
+? show them in rows => click lines: list or menu
+? no sound please => click crossed speaker: mute
+? show all the options => click lines: list or menu@2
+? any messages for me => click bell: notifications
+? book a hotel => look
+? change the currency => look
+? find a cheaper one => look
+== Safari | com.apple.Safari | Travel ideas 2
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: A week in Lisbon
+text: Where to stay and what to eat
+button: show sidebar
+popup: Tab Group picker
+field: Search or enter website name
+tab: Start Page, off
+tab: Travel ideas 2, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+icon: cloud: upload
+icon: bookmark: save for later
+icon: phone: call
+icon: house: home page
+icon: square: stop
+icon: video camera: video call or record a video
+icon: two sheets: copy
+icon: map pin: show the place
+icon: calendar: dates and events
+icon: round arrow: refresh or rotate
+icon: star: favorite
+? put it in the cloud => click cloud: upload
+? read this later => click bookmark: save for later
+? ring the hotel => click phone: call
+? to the first page => click house: home page
+? enough of this => click square: stop
+? talk face to face => click video camera: video call or record a video
+? duplicate it => click two sheets: copy
+? show it on the map => click map pin: show the place
+? choose the dates => click calendar: dates and events
+? check for changes => click round arrow: refresh or rotate
+? give it five points => click star: favorite
+? rent a car => look
+? pack my bag => look
+? show the prices => look

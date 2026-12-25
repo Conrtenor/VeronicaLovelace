@@ -1,0 +1,362 @@
+What should be picked from a list of names? Lines before the first screen are comments.
+== App | bundle id | window, then one thing for each line as "kind: name",
+then requests as "? request => right answer, or another right answer".
+An answer is "verb name", with "@2" for the second thing of that name, and "= text" for typing.
+"look" means that it is not on the list. Screens marked "held back" are never used for tuning.
+
+== Finder | com.apple.finder | Test files
+menus: Apple, Finder, File, Edit, View, Go, Window, Help
+text: Recents
+text: Shared
+text: Favorites
+text: Applications
+text: Desktop
+text: Documents
+text: Downloads
+text: Locations
+text: iCloud Drive
+text: AirDrop
+text: Network
+folder: Letters
+file: notes.txt
+file: numbers.csv
+folder: Photos
+button: New Folder
+option: icon view, on
+option: list view, off
+option: column view, off
+option: gallery view, off
+popup: Group
+button: Share
+button: Add Tags
+popup: Action
+button: Search
+button: Close window
+button: Full screen
+button: Minimise window
+text: Test files
+? Open the Letters folder => open Letters
+? Open the notes file => open notes.txt
+? open numbers.csv => open numbers.csv
+? go into photos => open Photos
+? Select the notes file => select notes.txt
+? Show the files as a list => click list view, off
+? Click the search button => click Search
+? Make a new folder => click New Folder
+? Go to my downloads => click Downloads
+? Close this window => click Close window
+? Open the Edit menu => click Edit
+? Open the Invoices folder => look
+? Open budget.xlsx => look
+? Click the trash can => look
+? Play the video => look
+
+== TextEdit | com.apple.TextEdit | Letter.rtf
+menus: Apple, TextEdit, File, Edit, Format, View, Window, Help
+field: Dear Ada, The totals are attached. Please check them by Friday.
+checkbox: bold, off
+checkbox: italic, off
+checkbox: underline, off
+checkbox: strikethrough, off
+button: text color
+button: text background color
+popup: typeface: Helvetica
+popup: style: Light
+field: font size: 12
+checkbox: align left, on
+checkbox: align center, off
+checkbox: align right, off
+checkbox: fully justify, off
+popup: list style
+popup: line spacing: 1,0
+button: Close window
+button: Full screen
+button: Minimise window
+image: Letter.rtf
+? Click the Bold button => click bold, off
+? Make it italic => click italic, off
+? Open the Format menu => click Format
+? Center the text => click align center, off
+? Change the font => click typeface: Helvetica
+? Set the font size to 18 => type font size: 12 = 18
+? Write Best wishes, Marta => type Dear Ada, The totals are attached. Please check them by Friday. = Best wishes, Marta
+? Change the text colour => click text color
+? Minimise the window => click Minimise window
+? Click the Send button => look
+? Tick the gift wrap box => look
+? Print this => look, click File
+
+== Safari | com.apple.Safari | Test desk
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Test desk
+field: Name, empty
+field: Search: old words
+password field: Password
+checkbox: Gift wrap, off
+field: Note: First line.
+button: Add lamp
+button: Send
+button: Delete order
+text: Nothing yet
+button: show sidebar
+popup: Tab Group picker
+button: uBlock Origin Lite
+tab: Start Page, off
+tab: Studio, off
+tab: Lamp shop, off
+tab: Test desk, on
+button: Share
+button: New Tab
+button: Tab Overview
+button: Close window
+? Click Add lamp => click Add lamp
+? Tick the Gift wrap box => click Gift wrap, off
+? Type Ada Lovelace into the name field => type Name, empty = Ada Lovelace
+? Search for green lamps => type Search: old words = green lamps
+? Write hello in the note => type Note: First line. = hello
+? put istanbul in the search box => type Search: old words = istanbul
+? Send it => click Send
+? Go to the lamp shop tab => click Lamp shop, off
+? Open a new tab => click New Tab
+? Delete the order => click Delete order
+? Click Checkout => look
+? Open the Letters folder => look
+? Type 34000 into the postcode field => look
+
+== Safari | com.apple.Safari | Lamp shop
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Develop, Window, Help
+heading: Lamp shop
+text: Search
+field: Search lamps, empty
+button: Search
+text: Blue lamp
+text: $24
+button: Add to basket
+text: Green lamp
+text: $31
+button: Add to basket
+text: Red lamp
+text: $19
+button: Add to basket
+checkbox: Gift wrap, off
+link: Next page
+button: show sidebar
+popup: Tab Group picker
+tab: Start Page, off
+tab: Lamp shop, on
+button: Share
+button: New Tab
+button: Close window
+? Add the green lamp to the basket => click Add to basket@2
+? Add the red lamp to the basket => click Add to basket@3
+? buy the cheapest lamp => click Add to basket@3
+? Go to the next page => click Next page
+? Search for desk lamps => type Search lamps, empty = desk lamps
+? I want it gift wrapped => click Gift wrap, off
+? Add the yellow lamp to the basket => look
+? Click Checkout => look
+? Sign in => look
+
+== Calculator | com.apple.calculator | Calculator
+menus: Apple, Calculator, File, Edit, View, Window, Help
+button: All Clear
+button: Change Sign
+button: Percent
+button: Divide
+button: 7
+button: 8
+button: 9
+button: Multiply
+button: 4
+button: 5
+button: 6
+button: Subtract
+button: 1
+button: 2
+button: 3
+button: Add
+button: 0
+button: Point
+button: Equals
+? Press 7 => click 7
+? Press plus => click Add
+? press times => click Multiply
+? Clear it => click All Clear
+? Press equals => click Equals
+? Press the square root button => look
+
+== System Settings | com.apple.systempreferences | Wi-Fi
+menus: Apple, System Settings, File, Edit, View, Window, Help
+field: Search, empty
+text: Wi-Fi
+text: Bluetooth
+text: Network
+text: Battery
+text: General
+text: Appearance
+text: Displays
+text: Sound
+text: Focus
+button: Back
+checkbox: Wi-Fi, on
+text: Home 5G
+button: Details…
+text: Known Networks
+text: Cafe Guest
+button: Connect
+popup: Ask to join networks: Notify
+button: Advanced…
+? Turn off wifi => click Wi-Fi, on
+? Turn on wifi => already Wi-Fi, on
+? Go to bluetooth settings => click Bluetooth
+? Connect to Cafe Guest => click Connect
+? Open the sound settings => click Sound
+? Search settings for keyboard => type Search, empty = keyboard
+? go back => click Back
+? Connect to Office Network => look
+? Turn on airplane mode => look
+
+== Mail | com.apple.mail | New Message | held back
+menus: Apple, Mail, File, Edit, View, Mailbox, Message, Format, Window, Help
+button: Send
+button: Attach
+button: Reply
+button: Photo Browser
+button: Show Stationery
+field: To:, empty
+field: Cc:, empty
+field: Subject:, empty
+popup: From: Work
+field: Message body, empty
+button: Close window
+button: Minimise window
+? Send the email => click Send
+? Set the subject to Monthly numbers => type Subject:, empty = Monthly numbers
+? Write see you on Friday in the message => type Message body, empty = see you on Friday
+? address it to ada@example.com => type To:, empty = ada@example.com
+? attach a file => click Attach
+? close this => click Close window
+? Archive this message => look, click Message
+? Click Unsubscribe => look
+
+== Notes | com.apple.Notes | Notes | held back
+menus: Apple, Notes, File, Edit, Format, View, Window, Help
+text: All iCloud
+text: Recipes
+text: Travel
+button: New Folder
+text: Pancakes
+text: Lentil soup
+text: Packing list
+button: New Note
+button: Delete
+button: Checklist
+popup: Text Styles
+button: Lock
+field: Search, empty
+field: Pancakes 200 g flour, 2 eggs, 300 ml milk
+? Make a new note => click New Note
+? Show me the packing list => click Packing list
+? Open the travel folder => click Travel
+? find lentil => type Search, empty = lentil
+? delete this note => click Delete
+? Start a checklist => click Checklist
+? Open the shopping note => look
+? Record audio => look
+
+== Calendar | com.apple.iCal | Calendar | held back
+menus: Apple, Calendar, File, Edit, View, Window, Help
+button: Calendars
+button: Inbox
+button: New Event
+option: Day, off
+option: Week, off
+option: Month, on
+option: Year, off
+button: previous month
+button: Today
+button: next month
+field: Search, empty
+heading: December 2026
+text: Dentist 14:00
+text: Ada's birthday
+? Show the week => click Week, off
+? Go to today => click Today
+? Go to January => click next month
+? Add an event => click New Event
+? Open the dentist appointment => click Dentist 14:00, open Dentist 14:00
+? Look for lunch => type Search, empty = lunch
+? Open the team meeting => look
+? Call Ada => look
+
+== Music | com.apple.Music | Music | held back
+menus: Apple, Music, File, Edit, Song, View, Controls, Account, Window, Help
+field: Search, empty
+text: Home
+text: Radio
+text: Recently Added
+text: Artists
+text: Albums
+text: Songs
+button: shuffle
+button: previous
+button: play
+button: next
+button: repeat
+slider: volume: 60
+button: lyrics
+button: playing next
+text: Clair de lune
+? Play => click play
+? skip this song => click next
+? Show the lyrics => click lyrics
+? Go to albums => click Albums
+? Search for Debussy => type Search, empty = Debussy
+? play the previous song => click previous
+? Shuffle => click shuffle
+? Follow this artist => look
+? Download the song => look, click Song
+
+== Safari | com.apple.Safari | Sign in | held back
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+heading: Sign in to Northwind
+field: Email address, empty
+password field: Password
+checkbox: Remember me, off
+button: Sign in
+link: Forgot password?
+link: Create an account
+button: Continue with Google
+text: Cookies help us run this site.
+button: Accept all
+button: Only necessary
+link: Terms
+link: Privacy
+option: Sign in, on
+button: New Tab
+button: Close window
+? Type ada@example.com as the email => type Email address, empty = ada@example.com
+? I forgot my password => click Forgot password?
+? Make a new account => click Create an account
+? Keep me signed in => click Remember me, off
+? Refuse the cookies => click Only necessary
+? read the privacy policy => click Privacy
+? Continue with Apple => look
+? Change the language to Turkish => look
+
+== TextEdit | com.apple.TextEdit | Save | held back
+menus: Apple, TextEdit, File, Edit, Format, View, Window, Help
+field: Save As:: Untitled
+field: Tags:, empty
+popup: Where: Documents
+popup: File Format: Rich Text Document
+button: Cancel
+button: Save
+button: New Folder
+? Save it => click Save
+? Call it Holiday plan => type Save As:: Untitled = Holiday plan
+? never mind => click Cancel
+? put it on the desktop => click Where: Documents
+? add the tag work => type Tags:, empty = work
+? Save it as a PDF => click File Format: Rich Text Document
+? Click Replace => look

@@ -1,0 +1,85 @@
+Written before the table of topics was. The format is that of leads.txt.
+
+== Safari | com.apple.Safari | Tea house
+link: Our teas
+link: Shipping and payment
+link: Returns
+link: Find us
+link: Contact
+link: Blog
+button: Basket (2)
+field: Search, empty
+text: Free sample with every order
+text: New: first flush Darjeeling
+? when will my order arrive? => click Shipping and payment
+? what is their email address? => click Contact
+? can I give the pot back if it is broken? => click Returns
+? where is the shop? => click Find us
+? do they sell matcha => click Our teas
+? who won the election? => look
+? how hot should the water be? => look
+
+== Safari | com.apple.Safari | City library
+tab: Search, on
+tab: Opening times, off
+tab: Events, off
+tab: Fees, off
+tab: Rooms, off
+text: Find books, films and games
+button: Sign in
+? is the library open on Sundays? => click Opening times, off
+? what do I pay if I bring a book back too late? => click Fees, off
+? is there anything for children this weekend? => click Events, off
+? can I book a room for my group? => click Rooms, off
+? how old is the building? => look
+? what is my password? => look
+
+== Safari | com.apple.Safari | Dr Lang, dentist
+link: Home
+link: Team
+link: Treatments
+link: Hours and location
+link: Careers
+link: Imprint
+button: Book online
+text: We take care of your smile
+? are you open on Friday afternoon? => click Hours and location
+? do you do implants? => click Treatments
+? how do I get there by bus? => click Hours and location
+? are you hiring? => click Careers
+? who are the doctors? => click Team
+? how tall is the Eiffel Tower? => look
+? what did I pay last time? => look
+
+== Safari | com.apple.Safari | Sea view inn
+link: Rooms and prices
+link: Menu
+link: Things to do
+link: How to find us
+link: Guest reviews
+button: Check dates
+text: A quiet house by the sea
+image: The inn in the evening
+? what is for dinner? => click Menu
+? what does a double room cost? => click Rooms and prices
+? do people like it there? => click Guest reviews
+? where can I park? => click How to find us
+? what can we do when it rains? => click Things to do
+? is the owner married? => look
+? how many grams are in an ounce? => look
+
+== Safari | com.apple.Safari | Headphones X2
+tab: Overview, on
+tab: Specs, off
+tab: Reviews, off
+tab: Shipping, off
+tab: Warranty, off
+button: Buy now
+text: 40 hours of music
+text: €149
+? how long does delivery take? => click Shipping, off
+? how heavy are they? => click Specs, off
+? what happens if they break after a year? => click Warranty, off
+? what do buyers say? => click Reviews, off
+? who invented headphones? => look
+? what is my order number? => look

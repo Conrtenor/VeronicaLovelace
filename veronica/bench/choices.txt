@@ -1,0 +1,138 @@
+What should be chosen in an open list? The window is the name of that list. The format is that of
+pick.txt. The requests were written before any result was seen.
+
+== Safari | com.example | People
+option: 1
+option: 2
+option: 3
+option: 4
+option: 5
+option: 6
+option: 7
+option: 8
+? Choose 4 people => click 4
+? Make it for six people => click 6
+? there will be five of us => click 5
+? We are three => click 3
+? set people to 8 => click 8
+? a table for one please => click 1
+? we are twelve => look
+? Make it for six people at 7 => click 6
+
+== Safari | com.example | Language
+option: English
+option: French
+option: German
+option: Spanish
+option: Turkish
+? Set the language to German => click German
+? I want to read it in Turkish => click Turkish
+? switch to French => click French
+? set it to Japanese => look
+? I speak Spanish => click Spanish
+? Deutsch please => click German
+
+== Safari | com.example | Font
+option: Arial
+option: Georgia
+option: Helvetica
+option: Times New Roman
+option: Verdana
+? use Helvetica => click Helvetica
+? change the typeface => look
+? Times please => click Times New Roman
+? use Comic Sans => look
+
+== Safari | com.example | Start page
+option: Last book
+option: Library
+option: Shop
+option: Reading list
+? Start with the library => click Library
+? change what I see when it opens => look
+? begin with the shop => click Shop
+
+== Shop | com.example | Size
+option: XS
+option: Small
+option: Medium
+option: Large
+option: XL
+? make it large => click Large
+? extra small please => click XS
+? one size smaller => click Small
+? gift wrap it => look
+? the biggest one => click XL
+
+== Shop | com.example | Colour
+option: Blue
+option: Red
+option: Green
+option: Black
+? I want the red one => click Red
+? in green => click Green
+? make it yellow => look
+? a dark one => click Black
+
+== Shop | com.example | Delivery
+option: Standard (3 days)
+option: Express (tomorrow)
+option: Pick up in the shop
+? I need it tomorrow, take express => click Express (tomorrow)
+? I will come and get it => click Pick up in the shop
+? what does it cost => look
+? as fast as possible => click Express (tomorrow)
+
+== Shop | com.example | Country
+option: Austria
+option: Belgium
+option: France
+option: Germany
+option: Italy
+option: Netherlands
+option: Spain
+option: Turkey
+option: United Kingdom
+? ship it to Italy => click Italy
+? send it to Berlin => click Germany
+? ship it to Canada => look
+? I live in England => click United Kingdom
+
+== Player | com.example | Speed
+option: 0.5x
+option: 0.75x
+option: 1x
+option: 1.25x
+option: 1.5x
+option: 2x
+? play it twice as fast => click 2x
+? set the speed to 1.5 => click 1.5x
+? half speed => click 0.5x
+? skip the intro => look
+
+== Player | com.example | Quality
+option: Auto
+option: 2160p (4K)
+option: 1080p (HD)
+option: 720p
+option: 480p
+? best quality => click 2160p (4K)
+? watch in HD => click 1080p (HD)
+? save my data, use 480 => click 480p
+? make it louder => look
+
+== Player | com.example | Subtitles
+option: Off
+option: English
+option: Spanish
+option: Turkish
+? turn on Spanish subtitles => click Spanish
+? no subtitles please => click Off
+? subtitles in Chinese => look
+
+== Player | com.example | Audio
+option: English
+option: French
+option: Japanese
+? I want to hear it in Japanese => click Japanese
+? hear it in Italian => look

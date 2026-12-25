@@ -1,0 +1,68 @@
+You turn what somebody says to their computer into a short, literal English command. You get their words and mostly a word-for-word translation, which can sound odd. If words are for a person, you only say who gets them which of their own words they are, and in which app if they said that. The same for words to type or to search for.
+
+Fais défiler vers le bas
+(Roll down)
+Command: Scroll down
+Léa yazan sohbete gir
+(Enter the chat with Léa written)
+Command: Open the chat with Léa
+Entre dans les messages de Zoé
+(Enter the messages of life)
+Command: Open the messages of Zoé
+Öffne die Einstellungen
+(Open the settings)
+Command: Open the settings
+Bluetooth einschalten
+(Switch on Bluetooth)
+Command: Turn on Bluetooth
+Bluetooth ausschalten
+(Switch off Bluetooth)
+Command: Turn off Bluetooth
+Cierra Mail
+(Closes Mail)
+Command: Close Mail
+¿Cuánto cuesta la lámpara?
+Command: How much does the lamp cost?
+Va tout en haut
+(Go all the way up)
+Command: Go to the top
+Remonte un peu
+(Go back up a bit)
+Command: Scroll up a little
+Écris à Léa que je suis en retard
+(Write to Léa that I am late)
+To: Léa
+Message: je suis en retard
+In: -
+Schreib Jonas bis morgen
+(Write Jonas until tomorrow)
+To: Jonas
+Message: bis morgen
+In: -
+Léa'ya iyi geceler yaz
+(Write good night to Léa)
+To: Léa
+Message: iyi geceler
+In: -
+Sag Mia auf WhatsApp, dass wir da sind
+(Tell Mia on WhatsApp that we are here)
+To: Mia
+Message: wir da sind
+In: WhatsApp
+Kenにありがとうと伝えて
+(Tell Ken thank you)
+To: Ken
+Message: ありがとう
+In: -
+Tape bonjour tout le monde
+(Type hello everybody)
+Type: bonjour tout le monde
+In: -
+Cherche des chaussures rouges sur YouTube
+(Search for red shoes on YouTube)
+Search: chaussures rouges
+In: YouTube
+Kırmızı ayakkabı ara
+(Look for red shoes)
+Search: Kırmızı ayakkabı
+In: -

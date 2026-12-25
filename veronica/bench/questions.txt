@@ -1,0 +1,417 @@
+Questions about a page. Each block has the page as Veronica reads it, then the questions. A line with "+" has
+words of which one must be in the answer ("=" for a whole word), and none of those in a line with "-" may be.
+A question without a "+" has no answer on its page.
+These were used to choose the wording of the prompt.
+
+== lamphelp
+Home | Lamps | Sale | Help
+
+# Help and contact
+We are a small shop in Leeds. We make every lamp ourselves.
+
+# Paying
+You can pay by card, PayPal or bank transfer. We do not take cash or cheques. With a bank transfer we begin your lamp once the money has arrived.
+
+# Our lamps
+All lamps come with a warm white bulb. They work with a dimmer, except for the Pico. The cable is 1.8 metres long. A longer cable of 3 metres is £6 more.
+
+# Changing your order
+You can change the colour until we start painting, usually two days after you order. Write to us at hello@lamps.example.
+
+# Delivery
+Where | How long | Price
+United Kingdom | How long: 3 to 5 working days | Price: £4.50, free above £80
+Europe | How long: 6 to 9 working days | Price: £14
+Rest of the world | How long: Up to 3 weeks | Price: £29
+We do not deliver on Sundays. You can also pick up your lamp in the workshop on Mill Street 8.
+
+# Sending something back
+You have 60 days to send a lamp back if you do not like it. You pay for the postage, unless the lamp arrived broken. Lamps made in your own colour cannot be sent back.
+
+# Guarantee
+If anything breaks within 5 years we repair it for free. Bulbs are not part of that.
+
+# Opening hours of the workshop
+Tuesday to Friday 10:00 to 17:00, Saturday 10:00 to 13:00.
+? how long does delivery take?
++ 3 to 5 | 3-5 | 3–5
+? how long does delivery to Spain take
++ 6 to 9 | 6-9 | 6–9
+- 3 to 5
+? can I pay with cash?
++ =no | not | don't
+? when is delivery free
++ 80
+? can I send it back if I don't like it?
++ 60
+? does the Pico work with a dimmer
++ =no | not | n't | except
+? do they have gift cards?
+? what are the opening hours on Saturday
++ 10
++ 13 | 1 pm | 1pm | 1:00
+- 17
+
+== hike
+# Over the ridge in one day
+Written by Nora Feld on 14 September
+I had wanted to walk the Karst ridge for years, and last Saturday the weather finally let me. The whole round is 19 kilometres with 1,150 metres of climbing, and it took me seven and a half hours including a long lunch.
+
+# Getting there
+Bus 14 leaves the station at Brenn every hour from 6:20. The ride takes 40 minutes. There is a car park at the start, but it is full by eight on fine days, and it costs 5 francs.
+
+# The climb
+The first two hours lead through beech forest. There is a spring at the second bridge, and after that no more water until the hut, so fill your bottles. I carried two litres and was glad about it.
+Above the trees the path gets narrow. Two short parts have a chain to hold on to. My friend Pavel, who does not like heights, turned around here and met me at the hut later.
+
+# The hut
+The Adler hut is open from June until the first weekend of October. They have soup, cheese and a very good plum cake. Beds are 38 francs, and you have to book them by phone. They only take cash.
+
+# The way down
+The way down on the north side was still wet and slippery. I fell once, but nothing happened. Poles would have helped, and I will bring mine next time.
+
+# Would I do it again?
+Yes, but not in July or August, because then the ridge is crowded and very hot. Dogs are allowed on a lead, though the chains are difficult for them.
+? how long is the walk?
++ 19
+? who wrote this
++ Nora
+? do I need cash at the hut?
++ yes | only | cash
+? why did Pavel turn around
++ height
+? what does a bed cost?
++ 38
+? can I bring my dog
++ yes | allowed | lead
+? is there a shower in the hut?
+? when does the first bus leave
++ 6:20
+
+== party
+# Lena's 40th birthday
+Saturday 16 May, from 18:00, at the boat house. Please answer by 1 May.
+
+# Guests
+Name | Answer | People | Food
+Anna Brandt | Answer: Coming | People: 2 | Food: Vegetarian
+Ben Okoye | Answer: Coming | People: 1 | Food: -
+Carla Reyes | Answer: No answer yet
+David Lund | Answer: Not coming | People: 0 | Food: -
+Elif Kaya | Answer: Coming | People: 4 | Food: Nut allergy
+Farid Nasser | Answer: No answer yet
+Greta Holm | Answer: Coming | People: 2 | Food: -
+Henry Cole | Answer: Not coming | People: 0 | Food: -
+Ines Duarte | Answer: No answer yet
+Jonas Weber | Answer: Coming | People: 1 | Food: Vegan
+
+# Who brings what
+• Anna: potato salad
+• Greta: the music
+• Jonas: two cakes
+
+# For the way home
+The last bus goes at 23:52. Elif has two free seats in the car.
+? who has not answered yet?
++ Carla
++ Farid
++ Ines
+- Anna
+- Ben
+- David
+- Henry
+? how many guests have said no
++ 2 | two
+? who is vegan?
++ Jonas
+- Anna
+? what does Greta bring
++ music
+? when is the party?
++ 16 May | May 16
+? is there a dress code
+? when does the last bus go?
++ 23:52
+
+== clinic
+# Practice at the park
+Family doctors, Elm Avenue 21, second floor. There is a lift.
+
+# Opening hours
+Day | Morning | Afternoon
+Monday | Morning: 8:00 to 12:00 | Afternoon: 14:00 to 18:00
+Tuesday | Morning: 8:00 to 12:00 | Afternoon: closed
+Wednesday | Morning: 8:00 to 11:00 | Afternoon: 15:00 to 19:00
+Thursday | Morning: 8:00 to 12:00 | Afternoon: 14:00 to 18:00
+Friday | Morning: 8:00 to 13:00 | Afternoon: closed
+
+# Our doctors
+
+# Dr Mira Stolz
+Children and vaccinations
+Speaks German, English and Polish
+
+# Dr Paul Renner
+Heart and blood pressure
+Speaks German and French
+
+# Dr Aylin Demir
+Skin and allergies
+Speaks German, Turkish and English
+
+# Prescriptions
+Order your repeat prescription by phone before 10:00 and collect it the same afternoon. After that it is ready the next day.
+
+# Holidays
+We are closed from 22 December to 2 January. In that time Dr Weiss on Station Road 5 looks after our patients.
+
+# Appointments
+Call 0555 20 30 40. If you cannot come, tell us at least 24 hours before, otherwise we charge 25 euros.
+? are they open on Tuesday afternoon?
++ =no | closed | not
+? which doctor speaks Turkish
++ Aylin | Demir
+- Stolz
+- Renner
+? until when are they open on Wednesday
++ 19
+? who can look at my skin?
++ Aylin | Demir
+- Stolz
+- Renner
+? what happens if I don't show up
++ 25
+? do they do x-rays?
+? who do I see during the Christmas holidays
++ Weiss
+
+== trains
+# Riverton to Oakford
+Friday 9 October, 1 adult
+Leaves | Arrives | Changes | Platform | Price | Notes
+07:12 | Arrives: 09:05 | Changes: 0 | Platform: 3 | Price: €34 | Notes: Busy
+07:48 | Arrives: 10:20 | Changes: 1 | Platform: 5 | Price: €19
+08:12 | Arrives: 10:05 | Changes: 0 | Platform: 3 | Price: €41 | Notes: Cancelled
+09:12 | Arrives: 11:05 | Changes: 0 | Platform: 3 | Price: €29 | Notes: 12 minutes late
+09:48 | Arrives: 12:20 | Changes: 1 | Platform: 6 | Price: €16
+11:12 | Arrives: 13:05 | Changes: 0 | Platform: 4 | Price: €24
+
+# Good to know
+Bicycles need their own ticket for €8. They are not allowed on trains that leave before 9:00.
+Children under 6 travel for free. You can give back a ticket until one day before, for a fee of €10.
+The café on board is open on trains without changes.
+[Later trains]
+? what is the cheapest train?
++ 16 | 9:48 | 09:48
+- 19
+- 24
+? which train is late
++ 9:12 | 09:12
+- 7:12
+- 11:12
+? when does the 7:48 arrive?
++ 10:20
+- 09:05
+? can I take my bike on the 7:12
++ =no | not
+? how much is a seat reservation?
+? which platform does the 11:12 leave from
++ 4
+- 3
+- 5
+- 6
+? is the 8:12 running?
++ =no | cancel | not
+
+== thread
+# Moving to the new office
+Sofia Marin | Mon 9:14
+Hi all, the new office at Harbour Lane 3 is ready from the 18th. I suggest we move on Thursday the 20th. The movers need about six hours and cost 1,400 euros.
+Tomas Vek | Mon 10:02
+Thursday is bad for me, we have the client visit. Could we do Friday the 21st instead?
+Sofia Marin | Mon 11:40
+Friday works with the movers too. So it is Friday the 21st, starting at 7:30. Please pack your own desk by Thursday evening. Boxes are in the kitchen.
+Lea Brandt | Mon 15:27
+I am on holiday that week. Could someone pack my desk? The plant goes to Tomas.
+Tomas Vek | Tue 8:55
+I will do your desk, Lea. Who has the keys for the new office?
+Sofia Marin | Tue 9:10
+I have two keys, and the third is with the caretaker, Mr Doyle. The internet there only works from the 24th, so please work from home on Monday.
+? when are we moving?
++ Fri | 21
+- 20th
+? what do the movers cost
++ 1,400 | 1400
+? who packs Lea's desk?
++ Tomas
+? where are the boxes
++ kitchen
+? who has the keys?
++ Sofia
++ Doyle | caretaker
+? what is the wifi password
+? when does the internet work?
++ 24
+
+== bill
+# Your electricity bill
+Customer number 4471 902. Period: 1 March to 31 August
+What | Amount | Price
+Electricity, 1,240 kWh | Amount: at €0.31 | Price: €384.40
+Basic fee, 6 months | Amount: at €11.50 | Price: €69.00
+Discount for paying online | Price: −€15.00
+Total | Price: €438.40
+Already paid | Price: €420.00
+Still to pay | Price: €18.40
+We will take the amount from your account ending in 88 on 28 September.
+
+# How you compare
+You used 9% less than in the same time last year. A home of your size uses about 1,500 kWh in six months.
+
+# From now on
+Your new monthly payment is €68 instead of €70. Your contract runs until 28 February and gets longer by a year if you do not cancel six weeks before that.
+
+# Questions?
+Call 0800 11 22 33, Monday to Friday from 8:00 to 20:00.
+? how much do I still have to pay?
++ 18.40 | 18,40
+- 438
+? when is the money taken
++ 28 Sep | Sep 28 | Sept 28 | September 28
+? did I use more than last year?
++ =no | less
+? what is my customer number
++ 4471 902 | 4471902
+? how much is my new monthly payment?
++ 68
+- will be €70
+- is €70
+? what does gas cost
+? when do I have to cancel?
++ six weeks | 6 weeks | January
+
+== phones
+# Four phones compared
+Aro 5 | Bolt X | Cedar Mini | Dune Pro
+Price | Aro 5: €399 | Bolt X: €649 | Cedar Mini: €549 | Dune Pro: €999
+Weight | Aro 5: 188 g | Bolt X: 201 g | Cedar Mini: 147 g | Dune Pro: 226 g
+Screen | Aro 5: 6.4 inches | Bolt X: 6.7 inches | Cedar Mini: 5.4 inches | Dune Pro: 6.8 inches
+Battery | Aro 5: 19 hours | Bolt X: 26 hours | Cedar Mini: 13 hours | Dune Pro: 24 hours
+Water | Aro 5: splashes only | Bolt X: up to 1 m | Cedar Mini: up to 1 m | Dune Pro: up to 6 m
+Storage | Aro 5: 128 GB | Bolt X: 256 GB | Cedar Mini: 128 GB | Dune Pro: 512 GB
+Headphone socket | Aro 5: yes | Bolt X: no | Cedar Mini: no | Dune Pro: no
+Updates until | Aro 5: 2028 | Bolt X: 2031 | Cedar Mini: 2030 | Dune Pro: 2033
+Our mark | Aro 5: 7.1 | Bolt X: 8.8 | Cedar Mini: 8.0 | Dune Pro: 8.6
+
+# Our opinion
+The Bolt X is our winner: it lasts the longest and its camera is nearly as good as that of the Dune Pro. If you have small hands, take the Cedar Mini. The Aro 5 is good value, but its camera is weak in the dark.
+All phones were bought by us. Tested in June.
+? which one has the longest battery life?
++ Bolt
+- Aro
+- Cedar
+? what is the lightest phone
++ Cedar
+- Aro
+- Bolt
+? how much is the Dune Pro?
++ 999
+- 649
+- 549
+- 399
+? which has a headphone socket
++ Aro
+- Bolt
+- Cedar
+- Dune
+? which phone can go 5 metres under water?
++ Dune
+- Bolt
+- Cedar
+? does it come with a charger
+? which one do they recommend?
++ Bolt
+
+== lease
+# House rules and rental terms
+Flat 12, third floor, Canal Street 40. Landlord: Mrs Ivers.
+
+# 1. Rent
+The rent is 870 euros a month plus 140 euros for heating and water. It is due on the third working day of each month. The deposit is two months' rent without heating.
+
+# 2. Pets
+Small animals in cages are fine. For cats and dogs you have to ask the landlord first.
+
+# 3. Quiet times
+Please be quiet from 22:00 to 7:00 and all day on Sundays. Playing an instrument is allowed for two hours a day outside these times.
+
+# 4. Laundry
+The laundry room is in the basement. Your day is Wednesday. The washing machine costs 1.50 euros and only takes coins.
+
+# 5. Rubbish
+Paper is collected every second Tuesday, everything else on Fridays. Put the bins out after 19:00 the evening before.
+
+# 6. Repairs
+Small repairs up to 75 euros are paid by the tenant. For everything else call the caretaker, Mr Sand, on 0555 71 72 73.
+
+# 7. Subletting
+You may rent out a room only with written permission. Short stays for tourists are forbidden.
+
+# 8. Moving out
+You can end the contract at any time with three months' notice, in writing. The walls have to be white when you leave.
+
+# 9. Bicycles
+Bicycles belong in the yard or the cellar, never in the stairwell.
+? can I have a cat?
++ ask | landlord | permission
+? how much is the deposit
++ 1,740 | 1740 | two months
+? when is my laundry day?
++ Wed
+- Tue
+- Fri
+? who do I call when the heating is broken
++ Sand | caretaker
+? can I put it on Airbnb?
++ =no | not | forbidden
+? is there a parking space
+? when is paper collected?
++ Tue
+- Friday
+
+== school
+# Class 4b, this week
+Time | Monday | Tuesday | Wednesday | Thursday | Friday
+8:00 | Monday: Maths | Tuesday: English | Wednesday: Maths | Thursday: Science | Friday: Art
+9:00 | Monday: English | Tuesday: Maths | Wednesday: Music | Thursday: Maths | Friday: Art
+10:15 | Monday: Science | Tuesday: Sport | Wednesday: English | Thursday: English | Friday: Maths
+11:15 | Monday: History | Tuesday: Sport | Wednesday: Science | Thursday: Religion | Friday: English
+12:15 | Monday: - | Tuesday: Music | Wednesday: - | Thursday: History | Friday: -
+
+# Homework
+• Maths: page 34, numbers 2 to 5, for Wednesday
+• English: learn the poem, for Friday
+• Science: bring a leaf, for Thursday
+
+# News
+On Friday the class goes to the museum instead of having Art. Please bring 4 euros and a packed lunch. We are back at 11:00.
+Mr Osei is ill this week, so Mrs Tan teaches Sport.
+The parents' evening is on 12 November at 19:30 in room 204.
+? what homework is due on Friday?
++ poem
+- leaf
+- 34
+? when is the parents' evening
++ 12 Nov | Nov 12 | November 12
+? who teaches sport this week?
++ Tan
+- by Mr Osei
+- Osei teaches
+? what is the first lesson on Thursday
++ Science
+- Maths
+? what does the trip cost?
++ 4
+? what is for lunch today
+? how many maths lessons are there this week?
++ 5 | five

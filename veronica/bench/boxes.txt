@@ -1,0 +1,77 @@
+Requests about things that you turn on and off, and the open tab among them. The format is that of pick.txt.
+Written before any result was seen.
+
+== Safari | com.apple.Safari | Reader settings
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+heading: Reader settings
+option: General, off
+option: Sound, off
+option: Privacy, on
+text: What others can see
+checkbox: Share statistics, on
+checkbox: Keep a history, on
+checkbox: Show my name to friends, off
+button: Save
+? stop sharing statistics => click Share statistics, on
+? don't send any numbers about me => click Share statistics, on
+? my friends should see who I am => click Show my name to friends, off
+? forget what I read => click Keep a history, on
+? no more history please => click Keep a history, on
+? play a sound => look
+? make the text bigger => look
+
+== Shop | com.example.shop | Your order
+menus: Apple, Shop, File, Edit, View, Window, Help
+heading: Your order
+text: Red lamp
+checkbox: Gift wrap, off
+text: Blue lamp
+checkbox: Gift wrap, off
+text: Green chair
+checkbox: Assemble it for me, off
+checkbox: Take the old one away, on
+checkbox: Send me news, on
+button: Buy now
+? wrap the blue one as a gift => click Gift wrap, off@2
+? I will put the chair together myself => already Assemble it for me, off | look
+? put the chair together for me => click Assemble it for me, off
+? I want to keep my old chair => click Take the old one away, on
+? no newsletter => click Send me news, on
+? I need no emails from you => click Send me news, on
+? change the address => look
+
+== Notes | com.example.todo | Today
+menus: Apple, Notes, File, Edit, View, Window, Help
+field: New task, empty
+button: Add
+checkbox: Buy milk, off
+button: Delete Buy milk
+checkbox: Call the dentist, on
+button: Delete Call the dentist
+checkbox: Water the plants, on
+button: Delete Water the plants
+checkbox: Write to Anna, off
+button: Delete Write to Anna
+? I got the milk => click Buy milk, off
+? the plants are still dry => click Water the plants, on
+? I have not called the dentist yet => click Call the dentist, on
+? Anna has her letter => click Write to Anna, off
+? take the milk off the list => click Delete Buy milk
+? get rid of the dentist => click Delete Call the dentist
+? share this list => look
+
+== Zoom | com.example.call | Call with Sam
+menus: Apple, Call, File, Edit, View, Window, Help
+checkbox: Microphone, on
+checkbox: Camera, off
+checkbox: Captions, off
+checkbox: Raise hand, off
+button: Leave
+button: People
+? mute me => click Microphone, on
+? let them see me => click Camera, off
+? I want to say something => click Raise hand, off
+? show what they say as text => click Captions, off
+? hang up => click Leave
+? who is here => click People
+? record this => look

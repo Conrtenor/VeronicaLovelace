@@ -1,0 +1,298 @@
+Questions about a page. Each block has the page as Veronica reads it, then the questions. A line with "+" has
+words of which one must be in the answer ("=" for a whole word), and none of those in a line with "-" may be.
+A question without a "+" has no answer on its page.
+These were written before Veronica saw any of the pages.
+
+== soup
+Recipes | Baking | My list
+
+# Red lentil soup
+By Hanna, 212 comments
+For 4 people. 15 minutes of work, 40 minutes in total.
+
+# You need
+• 250 g red lentils
+• 1 onion
+• 2 carrots
+• 3 cloves of garlic
+• 1 litre of vegetable stock
+• 200 ml coconut milk
+• 1 teaspoon cumin
+• half a lemon
+
+# How to do it
+1. Cut the onion and the carrots into small pieces. Fry them in oil for 5 minutes.
+2. Add the garlic and the cumin and stir for 1 minute.
+3. Add the lentils and the stock. Cook with the lid on for 20 minutes.
+4. Blend the soup, then stir in the coconut milk. Do not let it boil any more.
+5. Add lemon juice and salt.
+
+# Good to know
+It keeps for 3 days in the fridge and 3 months in the freezer. Freeze it before you add the coconut milk. If you have no coconut milk, use cream.
+One bowl has 340 calories and 16 g of protein.
+? how long does the soup take in total?
++ 40
+? how many carrots do I need
++ 2 | two
+? can I freeze it?
++ yes | 3 months | freez
+? what can I use instead of coconut milk?
++ cream
+? how long do I cook the lentils
++ 20
+- 40
+? is it spicy?
+? how many calories does a bowl have
++ 340
+
+== parcel
+# Parcel 00 3404 1187
+From: Bergmann Books. Weight: 1.9 kg
+It arrives tomorrow between 11:00 and 13:00.
+When | Where | What happened
+Tue 6 October, 04:12 | Where: Leipzig | What happened: In the sorting centre
+Mon 5 October, 18:30 | Where: Hamburg | What happened: Handed to us
+Sun 4 October, 20:05 | What happened: The sender has told us about the parcel
+
+# Not at home?
+We try twice. After that you can collect it at Kiosk Yildiz, Lange Street 40, for 7 days. Bring your passport or identity card. If you do not collect it, it goes back to the sender.
+You can choose a neighbour or a safe place until 22:00 today.
+
+# Damaged?
+Tell us within 7 days and keep the box.
+? when does my parcel come?
++ tomorrow | 7 Oct | Oct 7 | October 7
++ 11
+? who sent it
++ Bergmann
+? where is the parcel now?
++ Leipzig
+- Hamburg
+? what do I need to pick it up
++ passport | identity | ID
+? how long do they keep it for me?
++ 7 days | seven
+? how much did the shipping cost?
+? until when can I choose a neighbour
++ 22
+
+== gym
+# City gym prices
+
+# Light
+€19 a month
+Weekdays until 16:00
+No classes
+Leave every month
+
+# Full
+€34 a month
+All day, every day
+All classes
+12 months at least
+
+# Family
+€59 a month
+Two adults and all children
+All classes and the pool
+12 months at least
+Joining costs €25 once. Students get 20% off the Full plan. A day ticket is €12.
+
+# Classes today
+Time | Class | Teacher | Free places
+17:00 | Class: Yoga | Teacher: Mara | Free places: 4
+18:00 | Class: Boxing | Teacher: Idris | Free places: 0
+18:30 | Class: Spinning | Teacher: Kofi | Free places: 7
+19:30 | Class: Yoga | Teacher: Lin | Free places: 1
+
+# House rules
+Bring a towel. The sauna is only for people over 16. Lockers need a 1 euro coin.
+? which plan includes the pool?
++ Family
+- Light
+? what does the full plan cost for students
++ 27.20 | 27,20 | 20 % | 20%
+? can I still join the boxing class?
++ =no | full | not | 0
+? who teaches yoga at 19:30
++ Lin
+- Mara
+? can I use the light plan on Saturday?
++ =no | weekday | not
+? is there parking?
+? what is the cheapest way to try it once
++ 12 | day ticket
+? can my 14 year old son use the sauna?
++ =no | over 16 | not
+
+== storm
+# Storm closes the harbour bridge for three weeks
+By Karim Aziz, 11 November
+The harbour bridge will stay closed until 2 December after Sunday's storm damaged two of its cables, the city said on Tuesday. About 23,000 cars use the bridge every day.
+'Safety comes first,' said mayor Ruth Okafor. Engineers had found the damage during a check on Monday morning. Nobody was hurt.
+
+# How to get across
+Drivers have to use the Mill tunnel, where no toll is taken during the repairs. The ferry runs every 15 minutes instead of every 30, from 5:30 to midnight. Tram 4 ends at Fish Market. People on foot and on bicycles can take the ferry for free.
+
+# What it costs
+The repair will cost about 4 million euros. The insurance pays for half of it. The opposition says that the city had been warned about the cables in a report two years ago.
+
+# More news
+Library opens on Sundays
+New trees for Station Road
+? when does the bridge open again?
++ 2 Dec | Dec 2 | December 2 | three weeks
+? was anyone hurt
++ =no | nobody | not
+? how often does the ferry go?
++ 15
+? who is the mayor
++ Ruth | Okafor
+- Karim
+? how much does the city itself have to pay for the repair?
++ 2 million | half
+? what does the tunnel cost during the repairs
++ =no | free | nothing | not
+? how old is the bridge?
+? why is the bridge closed
++ storm | cable | damage
+
+== inbox
+# Inbox
+From | Subject | When
+Ola Lind | Subject: Lunch on Thursday? The Thai place at 12:30 | When: 9:41
+Bank | Subject: Your statement for September is ready | When: 8:15
+Jun Park | Subject: Slides for Monday, please check page 6 | When: Yesterday
+Ola Lind | Subject: Photos from the lake | When: Yesterday
+Rail | Subject: Your ticket to Bern, coach 7 seat 42 | When: Fri
+Dr Kern | Subject: Reminder: your appointment on 14 October at 8:40 | When: Fri
+Jun Park | Subject: Budget: we are 2,300 over | When: Thu
+7 messages, 3 not read. 4.1 GB of 15 GB used.
+? where does Ola want to have lunch?
++ Thai
+? when is my appointment with the doctor
++ 14 Oct | Oct 14 | October 14
+? which seat do I have on the train to Bern?
++ 42
+? how many messages have I not read
++ 3 | three
+? what does Jun want me to do?
++ page 6 | check | slides
+? what is Ola's phone number?
+? how much are we over budget
++ 2,300 | 2300
+
+== camera
+# Lumo Z30
+€879 was €999 · 4.6 of 5 stars (318 reviews)
+In stock in black. Silver arrives in about two weeks.
+Resolution | 26 megapixels
+Weight | 414 g with battery
+Video | 4K, up to 30 minutes
+Memory | two card slots
+Battery | about 390 pictures
+Bluetooth | yes
+Protected against rain | no
+
+# In the box
+Camera, battery, strap and charging cable. A lens and a memory card are not included.
+
+# What buyers say
+Petra, 5 stars: Light enough to take everywhere. The screen turns all the way around.
+Sam, 2 stars: The battery was empty after half a day. I sent it back.
+Omar, 4 stars: Great pictures at night, but the menu is confusing.
+[Add to basket] | [Compare]
+? does it come with a lens?
++ =no | not
+? how heavy is it
++ 414
+? can I use it in the rain?
++ =no | not
+? why did Sam send it back
++ battery
+? how much cheaper is it now?
++ 120 | 12 % | 12%
+? when can I get the silver one
++ two weeks | 2 weeks
+? how long is the guarantee?
+? how long can I film
++ 30
+
+== museum2
+Visit | Opening hours | Exhibitions | School classes
+
+# Welcome to the sea museum
+
+# Whales
+Until 10 January
+Second floor
+
+# Ship models
+Always here
+First floor
+
+# Under the ice
+From 3 February
+Second floor
+
+# Tickets
+Who | Price
+Adults | Price: €12
+Students and pensioners | Price: €8
+Children up to 14 | Price: free
+Families | Price: €22
+On the first Sunday of the month everyone gets in for free. Guided tours start at 11:00 and 15:00 and cost €4 more. Our café has a view of the harbour. Large bags have to stay in the cloakroom. Photos are fine without flash.
+? what does it cost for two adults?
++ 24
+? can I still see the whales in December
++ yes | until 10 Jan | January
+? when is entry free?
++ first Sunday | Sunday
+? can I take photos
++ yes | without flash | fine | allowed
+? on which floor are the ship models?
++ first | 1
+- second
+? is there a bus stop nearby?
+? when are the guided tours
++ 11
++ 15 | 3
+
+== plan
+# Lisbon, 4 days
+
+# Thursday
+Flight TP 565 at 11:25 from terminal 2. Arrives 13:40. Hotel Alba, Rua das Flores 12, check-in from 15:00. Dinner with Marta at 20:00.
+
+# Friday
+Tram 28 in the morning, castle at 11:00 (tickets are booked), beach in the afternoon.
+
+# Saturday
+Day trip to Sintra. Train every 20 minutes from Rossio, about 40 minutes. Bring a jacket, it is cooler there.
+
+# Sunday
+Check-out until 11:00. Flight home TP 568 at 18:10. Be at the airport at 16:00.
+
+# Still to do
+• [x] Book the hotel
+• [x] Castle tickets
+• [ ] Travel insurance
+• [ ] Ask Marta about the restaurant
+Hotel €366, flights €212, castle €30.
+? when is my flight home?
++ 18:10 | 6:10
+? what do I still have to do
++ insurance
++ Marta | restaurant
+- hotel is | book the hotel
+? how do I get to Sintra?
++ train
+? when do I have to leave the hotel on Sunday
++ 11
+? what did everything cost together?
++ 608
+? which terminal does the flight leave from
++ 2 | two
+? is breakfast included?
+? what am I doing on Friday morning
++ tram

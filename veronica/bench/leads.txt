@@ -1,0 +1,171 @@
+Which thing on the screen leads to the answer of a question that the page itself does not answer? The format is
+that of pick.txt. "look" means that nothing here does.
+
+== Safari | com.apple.Safari | Swim hall
+link: Prices
+link: Opening hours
+link: Courses
+link: Getting here
+link: Shop
+button: Log in
+text: Welcome to the swim hall
+text: The outdoor pool opens in May
+? until when can I swim today? => click Opening hours
+? how much is it for a family? => click Prices
+? is there a course for my 5 year old => click Courses
+? which bus goes there? => click Getting here
+? how deep is the pool? => look
+? who built the hall? => look
+? what is the wifi password => look
+? can I park there? => click Getting here
+
+== Safari | com.apple.Safari | Garden shop
+link: Home
+link: Plants
+link: Tools
+link: Delivery and returns
+link: About us
+link: Jobs
+button: Basket
+field: Search, empty
+text: Autumn sale
+text: 20% off all bulbs
+? how long does shipping take? => click Delivery and returns
+? can I send something back => click Delivery and returns
+? are they looking for people? => click Jobs
+? who runs the shop? => click About us
+? what time is it in Tokyo? => look
+? do they sell spades => click Tools
+? how do I water an orchid? => look
+
+== Safari | com.apple.Safari | Phone settings help
+link: Battery
+link: Camera
+link: Wi-Fi and Bluetooth
+link: Lock screen and passcode
+link: Sounds
+link: Contact support
+text: What do you need help with?
+button: Back
+? why is my phone empty so fast? => click Battery
+? how do I connect my headphones => click Wi-Fi and Bluetooth
+? how can I turn off the ringing? => click Sounds
+? I forgot my code, what do I do? => click Lock screen and passcode
+? how much does a new phone cost? => look
+? what is their phone number? => click Contact support
+? how many apps do I have? => look
+
+== Safari | com.apple.Safari | City council
+tab: News, on
+tab: Rubbish and recycling, off
+tab: Schools, off
+tab: Building permits, off
+tab: Parking permits, off
+text: Library closed on Monday
+text: New bridge opens in June
+? when is my bin collected? => click Rubbish and recycling, off
+? what does a parking permit cost => click Parking permits, off
+? when do the holidays start? => click Schools, off
+? can I build a shed in my garden? => click Building permits, off
+? who won the match last night? => look
+? how old is the mayor? => look
+
+== Safari | com.apple.Safari | Hotel Miramar
+link: Rooms
+link: Restaurant
+link: Spa
+link: Location
+link: Offers
+button: Book now
+text: Welcome to Hotel Miramar
+text: Family run since 1962
+image: The bay at sunset
+? when is breakfast? => click Restaurant
+? how far is it to the beach? => click Location
+? what does a massage cost? => click Spa
+? how big are the rooms => click Rooms
+? is there a cheaper price in winter? => click Offers
+? what is the capital of Spain? => look
+? who is the owner's daughter? => look
+
+== Safari | com.apple.Safari | Team wiki
+link: Holiday rules
+link: How to get a new laptop
+link: Travel costs
+link: Office map
+link: Who is who
+field: Search the wiki, empty
+button: New page
+button: Delete page
+text: Last changed by Priya
+? how many days off do I get? => click Holiday rules
+? where is the printer? => click Office map
+? do they pay for my train ticket? => click Travel costs
+? my computer is broken, how do I get another one? => click How to get a new laptop
+? who is responsible for marketing? => click Who is who
+? what is the weather like? => look
+? how much does the boss earn? => look
+? can I delete this page? => look
+
+== Safari | com.apple.Safari | Band page
+link: Tour dates
+link: Music
+link: Shirts and posters
+link: Members
+button: Play
+button: Follow
+text: The Quiet Lions
+text: New album out now
+? are they playing in Berlin? => click Tour dates
+? who plays the drums? => click Members
+? what does a T-shirt cost => click Shirts and posters
+? how many followers do they have? => look
+? what is the longest river? => look
+
+== Safari | com.apple.Safari | Insurance
+link: Car
+link: Home
+link: Health
+link: Report a claim
+link: Questions and answers
+button: Get a quote
+button: Sign in
+text: We are here for you
+? what do I do after an accident? => click Report a claim
+? is my bike covered if it is stolen from the cellar? => click Home
+? do they pay for glasses? => click Health
+? what is my policy number? => look
+? is it raining? => look
+
+== Safari | com.apple.Safari | Museum of clocks
+popup: Language: English
+link: Visit
+link: Tickets
+link: For schools
+link: The collection
+link: Shop
+text: The oldest clock here is from 1510
+button: Accept all
+button: Only necessary
+? what does it cost for students? => click Tickets
+? when are you open? => click Visit
+? is there a tour for my class? => click For schools
+? which clocks can I see? => click The collection
+? what is the director's name? => look
+? how many cookies do they use? => look
+
+== Safari | com.apple.Safari | Mail
+folder: Inbox
+folder: Sent
+folder: Drafts
+folder: Bin
+button: New message
+button: Reply
+button: Archive
+text: Ola Lind, Lunch on Thursday?
+text: Rail, Your ticket to Bern
+text: Bank, Your statement
+? what did I write to Ola yesterday? => open Sent
+? how much money do I have? => look
+? what is the capital of Peru? => look
+? did I delete the mail from Tim? => open Bin

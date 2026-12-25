@@ -1,0 +1,33 @@
+How should a request be split into steps? Lines before the first request are comments.
+"request => steps", divided by "|". A step is "do", "app", "press" or "scroll", then words that have to be in it.
+Requests after "== held back" are never used for tuning.
+
+Click Add lamp => do add lamp
+Open the Letters folder and open the first file => do letters | do first file
+Open Safari and search for green lamps => app safari | do green lamps | press return
+Make it bold and italic => do bold | do italic
+Add the green lamp to the basket, tick gift wrap and go to the next page => do green lamp basket | do gift wrap | do next page
+Type Ada Lovelace into the name field, then press enter => do ada lovelace name | press return
+Open the Notes app => app notes
+scroll down => scroll down
+Search for cats and dogs => do cats and dogs | press return
+Write see you at 5 and bring the report => do see you at 5 and bring the report
+close this window => do close window
+Open Mail and write an email to ada@example.com with the subject Lunch => app mail | do email | do ada@example.com | do lunch
+scroll down and click Next page => scroll down | do next page
+Press escape => press escape
+Go to the downloads folder and show it as a list => do downloads | do list
+Type hello, press return and type world => do hello | press return | do world
+== held back
+open Calculator and press 7, plus, 5 and equals => app calculator | do 7 | do plus | do 5 | do equals
+Turn off wifi and turn on bluetooth => do wifi | do bluetooth
+Open Music, search for Debussy and play the first song => app music | do debussy | press return | do first song
+Save this as Report and close the window => do report | do close
+Pause the music => do pause
+select the notes file and press space => do notes | press space
+Add a reminder to buy milk and eggs => do milk and eggs
+Tick gift wrap, then click Checkout => do gift wrap | do checkout
+launch TextEdit and type Dear Sam => app textedit | do dear sam
+Go back, scroll up and open the first link => do back | scroll up | do first link
+Put salt and pepper in the search box => do salt and pepper
+Switch to Finder => app finder

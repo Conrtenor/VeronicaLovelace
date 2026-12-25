@@ -1,0 +1,32 @@
+[package]
+name = "enchant-mac"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "veronica"
+path = "src/main.rs"
+
+[dependencies]
+enchant-core = { path = "../enchant-core" }
+screencapturekit = { version = "12.0.2", features = ["macos_15_0"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+serde_json = "1"
+objc2 = "0.6"
+objc2-foundation = "0.3"
+objc2-app-kit = "0.3"
+objc2-core-foundation = "0.3"
+objc2-quartz-core = "0.3"
+block2 = "0.6"
+dispatch2 = "0.3"
+accessibility-sys = "0.2.0"
+core-foundation = "0.10"
+libc = "0.2"
+objc2-core-graphics = { version = "0.3", default-features = false, features = ["std", "libc", "CGError", "CGEvent", "CGEventSource", "CGEventTypes", "CGRemoteOperation"] }
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,216 @@
+Questions about a page. Each block has the page as Veronica reads it, then the questions. A line with "+" has
+words of which one must be in the answer ("=" for a whole word), and none of those in a line with "-" may be.
+A question without a "+" has no answer on its page.
+These were written after the ones in questions-blind.txt had been used, again before the first run.
+
+== menu
+# The Olive Tree
+Open every day except Monday, 17:30 to 23:00. The kitchen closes at 22:00.
+
+# Starters
+Dish | Price | Contains
+Tomato soup | Price: €6.50 | Contains: milk
+Grilled squid | Price: €11 | Contains: seafood
+Stuffed peppers | Price: €8 | Contains: -
+
+# Main dishes
+Dish | Price | Contains
+Lamb with rosemary | Price: €22 | Contains: -
+Sea bream | Price: €24 | Contains: fish
+Mushroom risotto | Price: €16 | Contains: milk
+Aubergine bake | Price: €15 | Contains: milk, gluten
+
+# Sweet
+Dish | Price | Contains
+Almond cake | Price: €7 | Contains: nuts, egg
+Lemon sorbet | Price: €5 | Contains: -
+Children get half portions for half the price. On Wednesdays there is live music from 20:00. For groups of 8 or more, please book two days before on 0555 71 71.
+? are they open on Mondays?
++ =no | not | except | closed
+? what does the sea bream cost
++ 24
+? which main dishes have no milk in them?
++ lamb
++ bream
+- risotto
+- aubergine
+? what is the cheapest dessert
++ sorbet
+- almond
+? how much is the lamb for my kid?
++ 11
+- 22
+? do they deliver?
+? until when can I order food?
++ 22
+- 23:00
+
+== washer
+# Quick guide
+
+# Programs
+Program | Temperature | Takes | At most
+Cotton | Temperature: 60 °C | Takes: 2 h 50 min | At most: 8 kg
+Eco | Temperature: 40 °C | Takes: 3 h 35 min | At most: 8 kg
+Quick | Temperature: 30 °C | Takes: 30 min | At most: 3 kg
+Wool | Temperature: 20 °C | Takes: 45 min | At most: 1.5 kg
+Sport | Temperature: 40 °C | Takes: 1 h 10 min | At most: 4 kg
+
+# Problems
+The display says | What it means | What to do
+E1 | What it means: No water | What to do: Open the tap
+E2 | What it means: Water does not run off | What to do: Clean the filter behind the small door
+E3 | What it means: The door is open | What to do: Close the door until it clicks
+E4 | What it means: Too much in it | What to do: Take some clothes out
+
+# Looking after it
+Clean the filter every two months. Leave the door open after washing. Once a month run Cotton without clothes.
+The guarantee is 2 years. Our service is on 0555 40 40 from 8:00 to 18:00 on weekdays.
+? what does E2 mean?
++ run off | drain | water
+- no water
+- E3
+? how long does the eco program take
++ 3 h | 3 hours
++ 35
+? how much can I wash with quick?
++ 3 kg | 3kg
+? which program is for a jumper made of wool
++ wool
+? how often should I clean the filter?
++ two months | 2 months
+? can I dry clothes with it?
+? what do I do when it says E1
++ tap
+
+== forum
+# My chain keeps falling off
+rosa_k | 2 days ago
+Since last week the chain of my city bike falls off when I change to the smallest gear. The bike is 6 years old. What can I do?
+Milo | 2 days ago, 14 likes
+Turn the small screw marked H on the rear gear a quarter turn to the right. That solved it for me.
+bikedoc | yesterday, 31 likes
+Measure the chain first. After about 3,000 km it is worn and has to be replaced. A new chain costs around 20 euros. The screw only helps if the gear hanger is not bent.
+rosa_k | 3 hours ago
+Thank you! It was the hanger, it was bent. The shop on Dock Street fixed it for 15 euros in ten minutes.
+? what was wrong with the bike in the end?
++ hanger | bent
+? how much did the repair cost
++ 15
+- 20
+? who said that I should measure the chain?
++ bikedoc
+- Milo
+? when is a chain worn out
++ 3,000 | 3000
+? which brand is the bike?
+
+== weather
+# Weather in Brenn
+Now 11 °C, light rain, wind 24 km/h from the west
+Day | Weather | High | Low | Rain
+Tuesday | Weather: Rain | High: 13 °C | Low: 8 °C | Rain: 90%
+Wednesday | Weather: Cloudy | High: 14 °C | Low: 7 °C | Rain: 30%
+Thursday | Weather: Sunny | High: 18 °C | Low: 6 °C | Rain: 0%
+Friday | Weather: Sunny | High: 20 °C | Low: 9 °C | Rain: 5%
+Saturday | Weather: Thunderstorms | High: 19 °C | Low: 12 °C | Rain: 80%
+Sunday | Weather: Rain | High: 12 °C | Low: 8 °C | Rain: 70%
+
+# Sun and moon
+Sunrise 7:21, sunset 18:39. Full moon on Friday.
+
+# Warnings
+Strong wind on Saturday evening, up to 80 km/h above 1,000 metres.
+? will it rain on Thursday?
++ =no | sunny | 0 % | 0%
+? what is the warmest day
++ Friday
+- Saturday
+- Thursday
+? when does the sun go down?
++ 18:39
+? do I need an umbrella on Sunday
++ yes | rain | 70
+? how is the air quality?
+? which day is a storm coming
++ Saturday
+- Friday
+
+== course
+# Pottery for beginners
+With Ilse Hahn. Six evenings, Tuesdays from 18:30 to 20:45, starting on 3 November.
+€186 including clay. Firing costs €4 per piece.
+2 places left of 10.
+
+# What you will do
+1. Bowls by hand
+2. Cups and handles
+3. Working on the wheel
+4. Plates
+5. Colours and glazing
+6. Showing what we made
+
+# Please bring
+An apron and an old towel. Tools are there. Take off your rings.
+
+# If something comes up
+You can cancel for free until 20 October. After that we keep half of the price. If you miss an evening you can come to the Thursday group instead.
+? when is the first evening?
++ 3 Nov | Nov 3 | November 3
+? are there still places
++ yes | 2 | two
+? what do I have to bring?
++ apron
++ towel
+? how much do I lose if I cancel in November
++ half | 93 | 50 % | 50%
+? who teaches it?
++ Ilse | Hahn
+? is there an exam?
+
+== team
+# Office team
+
+# Ana Costa
+Office manager
+Room 104, phone 12
+Not here on Fridays
+
+# Leo Brandt
+Computers and phones
+Room 208, phone 31
+Here every day
+
+# Nadia Ross
+Pay and holidays
+Room 110, phone 17
+Mornings only
+
+# Tim Oduya
+Post and parcels
+Ground floor, phone 10
+8:00 to 14:00
+
+# Vera Lang
+Trips and hotels
+Room 212, phone 25
+On holiday until 12 October
+
+# Meeting rooms
+Book them at the front desk. The big room is for 20 people, the small one for 6. Coffee has to be ordered a day before.
+? who do I ask about my holidays?
++ Nadia
+- Ana
+- Vera
+? where can I find Leo
++ 208
+? can I talk to Nadia in the afternoon?
++ =no | morning | not
+? who books hotels
++ Vera
+- Ana
+- Tim
+? which meeting room fits 12 people?
++ big
+- small
+? when is the summer party?

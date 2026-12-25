@@ -1,0 +1,235 @@
+Requests with several details, for example "for six people at 7". The answers belong together, in any order, divided by
+" + ", and " | " is before another right answer. "= text" is what has to be typed, and "> text" what has to be chosen
+in a list. What is in a list stands in brackets. Requests where one thing is all there is to do are among them. For
+those it may find one thing or none, because they are then handled as in pick.txt.
+Written before any result was seen. The screens after "held back" have since been used to choose rules and a limit, so
+they no longer show how it does with something new.
+
+== Safari | com.apple.Safari | Table booking
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: show sidebar
+button: Go back
+field: smart search field: 127.0.0.1
+heading: Book a table at Luna
+field: Name, empty
+field: Phone, empty
+popup: People: 2 [1; 2; 3; 4; 5; 6; 7; 8]
+option: 6 pm, off
+option: 7 pm, off
+option: 8 pm, off
+option: 9 pm, off
+checkbox: Sit outside, off
+checkbox: Bring a dog, off
+field: Wishes, empty
+button: Check availability
+? Make it for six people at 7 => click People: 2 > 6 + click 7 pm, off
+? book for four at 8 under the name Ada => click People: 2 > 4 + click 8 pm, off + type Name = Ada
+? a table for three at 9 with my dog => click People: 2 > 3 + click 9 pm, off + click Bring a dog, off
+? put me down as Ada Lovelace with the phone number 0123 456 => type Name = Ada Lovelace + type Phone = 0123 456
+? Make it for five people => click People: 2 > 5
+? we want to sit outside at the lake => click Sit outside, off
+? change the time to 9 => click 9 pm, off
+? ask for a quiet table in the wishes => type Wishes = quiet table
+
+== Mail | com.example.mail | New message
+menus: Apple, Mail, File, Edit, View, Message, Window, Help
+button: Close
+heading: New message
+field: To, empty
+field: Copy to, empty
+field: Subject, empty
+field: Message, empty
+checkbox: Ask for a receipt, off
+button: Attach a file
+button: Save draft
+button: Send
+? Write to anna@example.com with the subject Lunch tomorrow => type To = anna@example.com + type Subject = Lunch tomorrow
+? address it to sam@example.com with a copy to tom@example.com => type To = sam@example.com + type Copy to = tom@example.com
+? make the subject Holiday plans => type Subject = Holiday plans
+? add the report from my desktop => click Attach a file
+? keep it for later => click Save draft
+? send it to tom@example.com with the subject Hello from Oslo => type To = tom@example.com + type Subject = Hello from Oslo
+
+== Safari | com.apple.Safari | Trains
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: Go back
+field: smart search field: 127.0.0.1
+heading: Find a train
+field: From, empty
+field: To, empty
+field: Date, empty
+popup: Passengers: 1 [1; 2; 3; 4; 5; 6]
+option: First class, off
+option: Second class, on
+checkbox: Only direct trains, off
+checkbox: Bring a bicycle, off
+button: Search trains
+link: Help
+? from Oslo to Bergen on Friday => type From = Oslo + type To = Bergen + type Date = Friday
+? a trip to Rome for two people => type To = Rome + click Passengers: 1 > 2
+? I want to go from Paris to Lyon with my bike => type From = Paris + type To = Lyon + click Bring a bicycle, off
+? travel in first class => click First class, off
+? show trains without changes => click Only direct trains, off
+? I need help with this page => click Help
+
+== Calendar | com.example.calendar | New event
+menus: Apple, Calendar, File, Edit, View, Window, Help
+heading: New event
+field: Title, empty
+field: Place, empty
+field: Starts at, empty
+field: Ends at, empty
+popup: Repeat: Never [Never; Every day; Every week; Every month; Every year]
+popup: Calendar: Home [Home; Work; Family]
+checkbox: All day, off
+button: Add guests
+button: Cancel
+button: Save
+? call it Dinner with Sam at Luna => type Title = Dinner with Sam at Luna | type Title = Dinner with Sam + type Place = Luna
+? name it Yoga and repeat it every week => type Title = Yoga + click Repeat: Never > Every week
+? from 8 to 9 in the evening => type Starts at = 8 + type Ends at = 9
+? it takes the whole day => click All day, off
+? put it in my work calendar => click Calendar: Home > Work
+? invite someone to this => click Add guests
+? the title is Dentist and it starts at 10 => type Title = Dentist + type Starts at = 10
+
+== Shop | com.example.shop | Red lamp
+menus: Apple, Shop, File, Edit, View, Window, Help
+heading: Red lamp
+text: A lamp for your desk, with a long cable
+text: $29
+popup: Size: Medium [Small; Medium; Large]
+popup: Colour: Red [Red; Blue; Green; White]
+popup: Quantity: 1 [1; 2; 3; 4; 5]
+checkbox: Gift wrap, off
+field: Message on the card, empty
+button: Add to basket
+button: Save for later
+link: Lamps with a short cable
+? the large one in blue => click Size: Medium > Large + click Colour: Red > Blue
+? two of them in green with gift wrap => click Quantity: 1 > 2 + click Colour: Red > Green + click Gift wrap, off
+? wrap it as a gift with the message Happy birthday => click Gift wrap, off + type Message on the card = Happy birthday
+? put the lamp in the basket => click Add to basket
+? the one with the short cable => click Lamps with a short cable
+? keep it for another day => click Save for later
+? make it small => click Size: Medium > Small
+
+== Player | com.example.player | Holiday film
+menus: Apple, Player, File, Edit, View, Window, Help
+heading: Holiday film
+button: Play
+popup: Speed: 1x [0.5x; 1x; 1.5x; 2x]
+popup: Quality: Auto [Auto; 2160p (4K); 1080p (HD); 720p]
+popup: Subtitles: Off [Off; English; Spanish; Turkish]
+button: Full screen
+button: Share
+button: Back to the list
+? play it at double speed with English subtitles => click Play + click Speed: 1x > 2x + click Subtitles: Off > English
+? watch it in full screen with the best quality => click Full screen + click Quality: Auto > 2160p (4K)
+? go back to the list of films => click Back to the list
+? start the film from the beginning => click Play
+? show it on the whole screen => click Full screen
+
+== Safari | com.apple.Safari | Find a hotel | held back
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: Go back
+field: smart search field: 127.0.0.1
+heading: Where are you going?
+field: City, empty
+field: Arrive, empty
+field: Leave, empty
+popup: Rooms: 1 [1; 2; 3; 4]
+popup: Guests: 2 [1; 2; 3; 4; 5; 6]
+checkbox: Breakfast, off
+checkbox: Pets welcome, off
+option: Any price, on
+option: Under $100, off
+option: Under $200, off
+button: Find hotels
+link: Your bookings
+? two rooms in Madrid with breakfast => click Rooms: 1 > 2 + type City = Madrid + click Breakfast, off
+? a hotel in Vienna from 3 May to 6 May => type City = Vienna + type Arrive = 3 May + type Leave = 6 May
+? somewhere in Porto for four guests under $200 => type City = Porto + click Guests: 2 > 4 + click Under $200, off
+? it has to take my cat => click Pets welcome, off
+? add breakfast => click Breakfast, off
+? show what I have booked => click Your bookings
+? we are three => click Guests: 2 > 3
+
+== Reminders | com.example.reminders | New reminder | held back
+menus: Apple, Reminders, File, Edit, View, Window, Help
+heading: New reminder
+field: What, empty
+field: Day, empty
+field: Time, empty
+popup: List: Personal [Personal; Work; Shopping]
+popup: Priority: None [None; Low; Medium; High]
+checkbox: Flag, off
+button: Cancel
+button: Done
+? remind me to call Mum at 5 => type What = call Mum + type Time = 5
+? buy bread on the shopping list => type What = buy bread + click List: Personal > Shopping
+? Pay the rent on Monday with high priority => type What = Pay the rent + type Day = Monday + click Priority: None > High
+? put a flag on it => click Flag, off
+? this one is for work => click List: Personal > Work
+? water the plants tomorrow at 9 => type What = water the plants + type Day = tomorrow + type Time = 9
+? never mind => click Cancel
+
+== Expenses | com.example.expenses | Add an expense | held back
+menus: Apple, Expenses, File, Edit, View, Window, Help
+heading: Add an expense
+field: Amount, empty
+field: Shop, empty
+field: Note, empty
+popup: Category: Other [Food; Travel; Home; Other]
+popup: Paid with: Card [Card; Cash]
+checkbox: Shared, off
+button: Attach a receipt
+button: Cancel
+button: Add
+? 12 euros at Lidl for food => type Amount = 12 + type Shop = Lidl + click Category: Other > Food | type Amount = 12 euros + type Shop = Lidl + click Category: Other > Food
+? I paid 40 in cash => type Amount = 40 + click Paid with: Card > Cash
+? the amount is 7.50 with the note coffee with Tom => type Amount = 7.50 + type Note = coffee with Tom
+? it was a train ticket for 23 => type Note = train ticket + type Amount = 23 + click Category: Other > Travel | type Note = train ticket + type Amount = 23 | type Amount = 23 + click Category: Other > Travel
+? we share this one => click Shared, off
+? add the receipt => click Attach a receipt
+? spent 15 at the bakery => type Amount = 15 + type Shop = bakery
+
+== Photos | com.example.photos | Export 3 photos | held back
+menus: Apple, Photos, File, Edit, Image, View, Window, Help
+heading: Export 3 photos
+popup: Kind: JPEG [JPEG; PNG; TIFF]
+popup: Size: Full size [Small; Medium; Large; Full size]
+popup: Colours: Original [Original; Black and white; Warm]
+checkbox: With place, on
+checkbox: With title, off
+field: Name, empty
+button: Cancel
+button: Export
+? as PNG in a small size => click Kind: JPEG > PNG + click Size: Full size > Small
+? name them Summer without the place => type Name = Summer + click With place, on
+? black and white please => click Colours: Original > Black and white
+? medium with the title => click Size: Full size > Medium + click With title, off
+? leave out where they were taken => click With place, on
+? call them Garden and Roses => type Name = Garden and Roses
+
+== Mail | com.example.mail | Inbox | held back
+menus: Apple, Mail, File, Edit, View, Message, Window, Help
+button: New message
+button: Reply
+button: Archive
+button: Delete
+field: Search, empty
+text: Ada
+text: Lunch on Friday at noon
+checkbox: Select, off
+text: Tom
+text: Tickets for two
+checkbox: Select, off
+text: Library
+text: Your books are due on Monday
+checkbox: Select, off
+? open the one about lunch on Friday => click Lunch on Friday at noon
+? show the message from Tom about the tickets => click Tickets for two | click Tom
+? write to someone new => click New message
+? look for books from the library => type Search = books from the library
+? the mail with the books that are due on Monday => click Your books are due on Monday

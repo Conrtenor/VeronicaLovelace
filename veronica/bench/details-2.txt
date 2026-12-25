@@ -1,0 +1,179 @@
+Written like details.txt, on screens that were not used before. These may be looked at.
+
+== Contacts | com.example.contacts | New contact
+menus: Apple, Contacts, File, Edit, View, Card, Window, Help
+heading: New contact
+field: First name, empty
+field: Last name, empty
+field: Company, empty
+field: Phone, empty
+field: Email, empty
+field: Birthday, empty
+popup: Group: None [None; Family; Friends; Work]
+checkbox: Favourite, off
+button: Add a photo
+button: Cancel
+button: Save
+? Ada Lovelace, born on 10 December, she is family => type First name = Ada + type Last name = Lovelace + type Birthday = 10 December + click Group: None > Family
+? Sam from Acme, his number is 0123 456 => type First name = Sam + type Company = Acme + type Phone = 0123 456
+? put Tom in my friends and make him a favourite => type First name = Tom + click Group: None > Friends + click Favourite, off
+? her email is ada@example.com and her birthday is in March => type Email = ada@example.com + type Birthday = March
+? he works at Acme => type Company = Acme
+? add her to the family group => click Group: None > Family
+? I want a picture for this one => click Add a photo
+? save it => click Save
+
+== Clock | com.example.clock | New alarm
+menus: Apple, Clock, File, Edit, View, Window, Help
+heading: New alarm
+field: Time, empty
+field: Label, empty
+popup: Sound: Radar [Radar; Bells; Birds; Piano]
+popup: Repeat: Never [Never; Every day; Weekdays; Weekends]
+checkbox: Snooze, on
+button: Cancel
+button: Save
+? wake me at 7 on weekdays with birds => type Time = 7 + click Repeat: Never > Weekdays + click Sound: Radar > Birds
+? 6:30 every day without snooze => type Time = 6:30 + click Repeat: Never > Every day + click Snooze, on
+? call it Take the pills and ring at 9 => type Label = Take the pills + type Time = 9
+? an alarm for 8 with the piano, then save it => type Time = 8 + click Sound: Radar > Piano + click Save
+? at a quarter past five => type Time = quarter past five
+? I like bells better => click Sound: Radar > Bells
+? no snoozing => click Snooze, on
+
+== Safari | com.apple.Safari | Send a parcel
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: show sidebar
+button: Go back
+field: smart search field: 127.0.0.1
+heading: Send a parcel
+field: Weight in kg, empty
+field: From, empty
+field: To, empty
+popup: Size: Small [Small; Medium; Large]
+option: Standard, on
+option: Express, off
+checkbox: Insurance, off
+checkbox: Pick it up at my door, off
+button: Show the price
+link: What may I send?
+? a large parcel from Bern to Oslo with express => click Size: Small > Large + type From = Bern + type To = Oslo + click Express, off
+? it weighs 5 kg and goes to Rome => type Weight in kg = 5 + type To = Rome
+? express with insurance => click Express, off + click Insurance, off
+? medium size, 3 kilos, please insure it => click Size: Small > Medium + type Weight in kg = 3 + click Insurance, off
+? collect it from my house and send it to Madrid => click Pick it up at my door, off + type To = Madrid
+? to Lisbon by express and show the price => type To = Lisbon + click Express, off + click Show the price
+? what does it cost => click Show the price
+? am I allowed to send a battery => click What may I send?
+
+== Notes | com.example.tasks | Tasks
+menus: Apple, Tasks, File, Edit, View, Window, Help
+heading: New task
+field: Title, empty
+field: Notes, empty
+field: Due, empty
+popup: Project: Inbox [Inbox; Home; Garden; Office]
+popup: Person: Nobody [Nobody; Ada; Sam; Tom]
+checkbox: Important, off
+button: Cancel
+button: Add task
+? mow the lawn on Saturday in the garden project => type Title = mow the lawn + type Due = Saturday + click Project: Inbox > Garden
+? Sam should fix the door by Tuesday => click Person: Nobody > Sam + type Title = fix the door + type Due = Tuesday
+? order new chairs for the office, this is important => type Title = order new chairs + click Project: Inbox > Office + click Important, off
+? clean the kitchen tomorrow and give it to Tom => type Title = clean the kitchen + type Due = tomorrow + click Person: Nobody > Tom
+? paint the fence, due in May => type Title = paint the fence + type Due = May
+? give this to Ada => click Person: Nobody > Ada
+? this is for the garden => click Project: Inbox > Garden
+? it is important => click Important, off
+
+== Safari | com.apple.Safari | Order a pizza
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: show sidebar
+button: Go back
+field: smart search field: 127.0.0.1
+heading: Your pizza
+popup: Kind: Margherita [Margherita; Salami; Mushroom; Tuna]
+option: Small, off
+option: Medium, on
+option: Large, off
+checkbox: Extra cheese, off
+checkbox: Without onions, off
+field: Street, empty
+field: Phone, empty
+field: Note for the driver, empty
+option: Deliver it, on
+option: I collect it, off
+button: Order now
+? a large salami with extra cheese => click Large, off + click Kind: Margherita > Salami + click Extra cheese, off
+? mushroom, no onions, to 12 Mill Road => click Kind: Margherita > Mushroom + click Without onions, off + type Street = 12 Mill Road
+? tell the driver the bell is broken, my number is 0123 456 => type Note for the driver = the bell is broken + type Phone = 0123 456 | type Note for the driver = bell is broken + type Phone = 0123 456
+? I will pick up a small tuna => click I collect it, off + click Small, off + click Kind: Margherita > Tuna
+? bring it to 5 Park Street => type Street = 5 Park Street
+? I am very hungry, make it large => click Large, off
+? more cheese please => click Extra cheese, off
+
+== Music | com.example.music | New playlist
+menus: Apple, Music, File, Edit, View, Controls, Window, Help
+heading: New playlist
+field: Name, empty
+field: Description, empty
+popup: Sort by: Date added [Date added; Title; Artist; Length]
+popup: Who can see it: Only me [Only me; My friends; Everyone]
+checkbox: Repeat, off
+checkbox: Shuffle, off
+button: Choose a cover
+button: Cancel
+button: Create
+? call it Summer and share it with my friends => type Name = Summer + click Who can see it: Only me > My friends
+? Running, shuffled and on repeat => type Name = Running + click Shuffle, off + click Repeat, off
+? name it Sleep, describe it as slow songs for the night => type Name = Sleep + type Description = slow songs for the night
+? sorted by artist and visible to everyone => click Sort by: Date added > Artist + click Who can see it: Only me > Everyone
+? a list named Party with everything mixed up => type Name = Party + click Shuffle, off
+? it needs a cover => click Choose a cover
+? nobody else should see it => click Who can see it: Only me > Only me
+
+== Safari | com.apple.Safari | Rent a car
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: show sidebar
+button: Go back
+field: smart search field: 127.0.0.1
+heading: Rent a car
+field: Pick up in, empty
+field: From day, empty
+field: To day, empty
+field: Age of the driver, empty
+popup: Kind of car: Any [Any; Small; Family; Van]
+option: Automatic, off
+option: Manual, off
+checkbox: Child seat, off
+checkbox: Second driver, off
+button: Find cars
+? a van in Rome from Monday to Thursday => click Kind of car: Any > Van + type Pick up in = Rome + type From day = Monday + type To day = Thursday
+? something small, automatic, for the 5th => click Kind of car: Any > Small + click Automatic, off + type From day = 5th
+? I am 34 and my wife drives too => type Age of the driver = 34 + click Second driver, off
+? we need a child seat and pick it up in Lyon => click Child seat, off + type Pick up in = Lyon
+? a family car until 8 July, then find cars => click Kind of car: Any > Family + type To day = 8 July + click Find cars
+? I can only drive an automatic => click Automatic, off
+? the baby comes with us => click Child seat, off
+
+== Health | com.example.health | Log a workout
+menus: Apple, Health, File, Edit, View, Window, Help
+heading: Log a workout
+popup: Activity: Walking [Walking; Running; Cycling; Swimming]
+field: Minutes, empty
+field: Distance in km, empty
+field: Day, empty
+field: How it felt, empty
+option: Easy, off
+option: Normal, off
+option: Hard, off
+checkbox: With others, off
+button: Cancel
+button: Save
+? I ran 5 km in 30 minutes => click Activity: Walking > Running + type Distance in km = 5 + type Minutes = 30
+? swimming for 45 minutes yesterday, it was hard => click Activity: Walking > Swimming + type Minutes = 45 + type Day = yesterday + click Hard, off
+? an easy ride of 20 km on Sunday with Sam => click Easy, off + click Activity: Walking > Cycling + type Distance in km = 20 + type Day = Sunday + click With others, off
+? 10 km by bike, it felt great => type Distance in km = 10 + click Activity: Walking > Cycling + type How it felt = great
+? a normal run, 40 minutes, and save it => click Normal, off + click Activity: Walking > Running + type Minutes = 40 + click Save
+? it took 25 minutes => type Minutes = 25
+? that was hard => click Hard, off

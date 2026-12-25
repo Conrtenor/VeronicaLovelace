@@ -1,0 +1,125 @@
+Requests that need a choice list. The answer is the list to open, the format is that of pick.txt.
+Written before any result was seen, except the last screen: there, "open the second one" once took the
+second of Safari's tab groups.
+
+== Safari | com.apple.Safari | Table booking
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: show sidebar
+button: Go back
+field: smart search field: 127.0.0.1
+heading: Book a table at Luna
+field: Name, empty
+field: Phone, empty
+popup: People: 2
+option: 6 pm, off
+option: 7 pm, off
+option: 8 pm, off
+option: 9 pm, off
+checkbox: Sit outside, off
+checkbox: Bring a dog, off
+field: Wishes, empty
+button: Check availability
+? Choose 4 people => click People: 2
+? Make it for six people => click People: 2
+? there will be five of us => click People: 2
+? We are three => click People: 2
+? set people to 8 => click People: 2
+? a table for one please => click People: 2
+? eat at 9 => click 9 pm, off
+? we want to sit in the garden => click Sit outside, off
+? pay the bill => look
+? book a hotel room => look
+
+== Safari | com.apple.Safari | Reader settings
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: show sidebar
+button: Go back
+heading: Reader settings
+option: General, on
+option: Sound, off
+option: Privacy, off
+checkbox: Dark mode, off
+checkbox: Notifications, on
+text: Text size
+button: Smaller
+text: 16
+button: Larger
+popup: Language: English
+popup: Font: Georgia
+popup: Start page: Last book
+? Set the language to German => click Language: English
+? I want to read it in Turkish => click Language: English
+? switch to French => click Language: English
+? use Helvetica => click Font: Georgia
+? change the typeface => click Font: Georgia
+? Start with the library => click Start page: Last book
+? change what I see when it opens => click Start page: Last book
+? make the letters bigger => click Larger
+? show me the reading history => look
+? delete my account => look
+
+== Notes | com.example.shop | Order 118
+menus: Apple, Shop, File, Edit, View, Window, Help
+heading: Order 118
+popup: Size: Medium
+popup: Colour: Blue
+popup: Delivery: Standard
+popup: Country: France
+field: Street, empty
+field: City, empty
+button: Continue
+button: Cancel
+link: Terms
+? make it large => click Size: Medium
+? I want the red one => click Colour: Blue
+? I need it tomorrow, take express => click Delivery: Standard
+? ship it to Italy => click Country: France
+? extra small please => click Size: Medium
+? in green => click Colour: Blue
+? go on => click Continue
+? what does it cost => look
+? gift wrap it => look
+? write a review => look
+
+== Player | com.example.player | Movie night
+menus: Apple, Player, File, Edit, View, Window, Help
+heading: Movie night
+button: Play
+button: Pause
+popup: Speed: 1x
+popup: Quality: Auto
+popup: Subtitles: Off
+popup: Audio: English
+checkbox: Autoplay, on
+button: Full screen
+? play it twice as fast => click Speed: 1x
+? best quality => click Quality: Auto
+? turn on Spanish subtitles => click Subtitles: Off
+? I want to hear it in Japanese => click Audio: English
+? set the speed to 1.5 => click Speed: 1x
+? watch in HD => click Quality: Auto
+? pause => click Pause
+? rent another movie => look
+? who is the actor => look
+
+== Safari | com.apple.Safari | Small mail
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+heading: Small mail
+button: Write a message
+heading: Inbox
+button: Omar Dinner on Friday
+button: Tom Photos from the lake
+button: Anna Your invoice for May
+button: Library Books due soon
+button: Mia Are you there?
+popup: Tab Group picker
+button: show sidebar
+button: Go back
+field: smart search field: 127.0.0.1
+button: Share
+button: New Tab
+? open the second one => click Tom Photos from the lake
+? take the third => click Anna Your invoice for May
+? the last one please => click Mia Are you there?
+? show me the next one => look | click Tom Photos from the lake
+? choose another group => click Tab Group picker

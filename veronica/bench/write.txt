@@ -1,0 +1,51 @@
+Requests that start with "write": the first ones mean typing, the last ones a button.
+
+== Notes | com.apple.Notes | Notes
+button: New Note
+button: Delete
+button: Share
+row: Shopping
+row: Ideas for the garden
+field: Search, empty
+field: Note: Shopping. Milk, eggs
+? write bread and butter => type Note: Shopping. Milk, eggs = bread and butter
+? write call Sam tomorrow => type Note: Shopping. Milk, eggs = call Sam tomorrow
+? write I will be there at six => type Note: Shopping. Milk, eggs = I will be there at six
+
+== Messages | com.apple.MobileSMS | Ben
+button: Compose
+row: Ben, See you soon
+row: Anna, Thanks!
+field: Search, empty
+button: FaceTime
+text: Are you coming tonight?
+button: Apps
+field: Message, empty
+button: Emoji
+? write yes, I am on my way => type Message, empty = yes, I am on my way
+? write thanks for the photos => type Message, empty = thanks for the photos
+? write good morning => type Message, empty = good morning
+? write a new message to Anna => click Compose
+
+== TextEdit | com.apple.TextEdit | Letter.rtf
+popup: Font: Helvetica
+checkbox: bold, off
+button: align left
+field: Dear Ada, The totals are attached.
+? write Kind regards, Marta => type Dear Ada, The totals are attached. = Kind regards, Marta
+? write please answer by Friday => type Dear Ada, The totals are attached. = please answer by Friday
+
+== Safari | com.apple.Safari | Film night
+button: show sidebar
+field: Search or enter website name
+tab: Film night, on
+button: Share
+button: New Tab
+heading: Film night
+text: Which film shall we see?
+button: Write a review
+field: Your comment, empty
+button: Post
+? write the old one with the train => type Your comment, empty = the old one with the train
+? write I liked it in the comment => type Your comment, empty = I liked it
+? write a review => click Write a review

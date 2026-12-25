@@ -1,0 +1,102 @@
+Written like details.txt, on screens that were not used before. Only the totals of this file may be looked at, never the
+single results, so it shows how Veronica does with something new.
+
+== Safari | com.apple.Safari | Cinema
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: show sidebar
+button: Go back
+field: smart search field: 127.0.0.1
+heading: Tickets for tonight
+field: Name, empty
+field: Email, empty
+popup: Tickets: 1 [1; 2; 3; 4; 5; 6]
+popup: Row: Any [Any; Front; Middle; Back]
+option: 5 pm, off
+option: 8 pm, off
+option: 10 pm, off
+checkbox: Popcorn, off
+checkbox: Student price, off
+button: Buy tickets
+link: Other films
+? three tickets for the 8 pm show => click Tickets: 1 > 3 + click 8 pm, off
+? two in the back row with popcorn => click Tickets: 1 > 2 + click Row: Any > Back + click Popcorn, off
+? four seats at 5, my name is Ada => click Tickets: 1 > 4 + click 5 pm, off + type Name = Ada
+? send them to ada@example.com, I am a student => type Email = ada@example.com + click Student price, off
+? in the middle at 10 => click Row: Any > Middle + click 10 pm, off
+? for Tom, two tickets and popcorn => type Name = Tom + click Tickets: 1 > 2 + click Popcorn, off
+? what else is on => click Other films
+? we want popcorn => click Popcorn, off
+? sit in the front => click Row: Any > Front
+
+== Calendar | com.example.calendar | New appointment
+menus: Apple, Calendar, File, Edit, View, Window, Help
+heading: New appointment
+field: Title, empty
+field: Place, empty
+field: Date, empty
+field: Start, empty
+field: End, empty
+popup: Reminder: None [None; 10 minutes before; 1 hour before; 1 day before]
+popup: Calendar: Private [Private; Work; Family]
+checkbox: All day, off
+button: Cancel
+button: Add
+? dentist on Monday at 3 => type Title = dentist + type Date = Monday + type Start = 3
+? lunch with Sam at Luna on Friday => type Title = lunch with Sam + type Place = Luna + type Date = Friday
+? team meeting tomorrow from 9 to 10 in the work calendar => type Title = team meeting + type Date = tomorrow + type Start = 9 + type End = 10 + click Calendar: Private > Work
+? Ada's birthday on 10 December, all day => type Title = Ada's birthday + type Date = 10 December + click All day, off
+? on Tuesday at 4 and remind me one hour before => type Date = Tuesday + type Start = 4 + click Reminder: None > 1 hour before
+? pick up the kids at 5, family calendar => type Title = pick up the kids + type Start = 5 + click Calendar: Private > Family
+? it is in room 12 => type Place = room 12
+? this takes the whole day => click All day, off
+? remind me a day before => click Reminder: None > 1 day before
+
+== Bank | com.example.budget | New expense
+menus: Apple, Budget, File, Edit, View, Window, Help
+heading: New expense
+field: Amount, empty
+field: Shop, empty
+field: Date, empty
+field: Note, empty
+popup: Category: Other [Other; Food; Travel; Clothes; Home]
+popup: Paid with: Card [Card; Cash]
+checkbox: Every month, off
+button: Attach the receipt
+button: Cancel
+button: Save
+? 12 euros at Luna for food => type Amount = 12 + type Shop = Luna + click Category: Other > Food
+? I paid 40 in cash yesterday => type Amount = 40 + click Paid with: Card > Cash + type Date = yesterday
+? new shoes for 80, that is clothes => type Note = new shoes + type Amount = 80 + click Category: Other > Clothes
+? 9.99 every month for music => type Amount = 9.99 + click Every month, off + type Note = music
+? the train to Rome was 55 on Friday, travel => type Note = train to Rome + type Amount = 55 + type Date = Friday + click Category: Other > Travel
+? 25 and save it => type Amount = 25 + click Save
+? it was cash => click Paid with: Card > Cash
+? here is the receipt => click Attach the receipt
+
+== Safari | com.apple.Safari | Flat search
+menus: Apple, Safari, File, Edit, View, History, Bookmarks, Window, Help
+button: show sidebar
+button: Go back
+field: smart search field: 127.0.0.1
+heading: Find a flat
+field: City, empty
+field: Rent up to, empty
+popup: Rooms: Any [Any; 1; 2; 3; 4]
+popup: Sort by: Newest [Newest; Cheapest; Largest]
+option: Rent, on
+option: Buy, off
+checkbox: Balcony, off
+checkbox: Garden, off
+checkbox: Furnished, off
+checkbox: Pets allowed, off
+button: Search
+link: Saved searches
+? a flat in Porto with three rooms and a balcony => type City = Porto + click Rooms: Any > 3 + click Balcony, off
+? two rooms in Vienna up to 900 => click Rooms: Any > 2 + type City = Vienna + type Rent up to = 900
+? Oslo with a garden for my dog => type City = Oslo + click Garden, off + click Pets allowed, off
+? I want to buy something with four rooms => click Buy, off + click Rooms: Any > 4
+? furnished, in Madrid, and the cheapest first => click Furnished, off + type City = Madrid + click Sort by: Newest > Cheapest
+? Bern below 1500 and search => type City = Bern + type Rent up to = 1500 + click Search
+? show my saved searches => click Saved searches
+? I have a cat => click Pets allowed, off
+? sort by size => click Sort by: Newest > Largest
